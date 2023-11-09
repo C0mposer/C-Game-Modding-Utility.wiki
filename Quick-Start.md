@@ -1,4 +1,3 @@
-## Quick Start:
 ***This quick start will get you up and running creating a mod that runs every frame along side a game***
 
 #### Creating a Project
