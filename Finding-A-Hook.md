@@ -2,8 +2,11 @@ Depending on the platform your game is on, you will need to use different emulat
 
 ## Finding an every-frame hook
 ### PS1
+TODO
 ### PS2
+TODO
 ### Gamecube
+TODO
 
 ## Different methods to replacing instruction in hook function
 ### Replacing the return from a function call
@@ -27,6 +30,3 @@ What these instructions do is jump to a specified function, and then store the r
 If we replace a function call inside of an ideal hook function with a jump and link/branch and link to our custom code we, instead of jumping to the the original specified function, jump to our custom code. We have an issue though, that original function call is no longer happening. What we can do however, is call that function as the first thing in our custom code. So if the jal/bl we are replacing is to ```foo()```, just call **foo()** as the first thing in your custom code. This approach can work well, but has a bit more set up. (*note, we DO use a jal/bl, not a j/b when replacing a function call. We DO want to update the return register, since we we're replacing a function call that would have also done that.*)
 This is a very basic visualization of the concept:
 ![call_image](https://github.com/C0mposer/C-Game-Modding-Utility/blob/main/images/call%20hook.png?raw=true)
-
-
-TODO
