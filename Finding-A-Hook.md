@@ -11,7 +11,7 @@ Depending on the game platform's assembly language, a return from a function cou
 What these instructions essentially do, is jump to the "return" register, which is stored when a function is called with a link. So it takes the program back to whatever called the function.  
 If we replace the return at the end of an ideal hook function with a jump/branch to our custom code we, instead of jumping back to the return register, jump to our custom code! What's nice about this approach, is that we aren't changing any important instructions. And since we aren't updating the return register, once our custom code returns at the very end, it will automatically jump back to where it needs to! (*note, this is why we DO use a j/b, and don't use a jal/bl when replacing a return. We DON'T want to update the return register, since that is what makes this trick work*)
 This is a very basic visualization of the concept:
-![call_image](https://github.com/C0mposer/C-Game-Modding-Utility/blob/main/images/call%20hook.png?raw=true)
+![image](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/2eae007a-e94a-4d92-ae48-c30de2254e5d)
 
 ### Replacing a function call
 Depending on the game platform's assembly language, a function call could look a few different ways:  
@@ -22,7 +22,7 @@ Depending on the game platform's assembly language, a function call could look a
 What these instructions do is jump to a specified function, and then store the return register for returning later.
 If we replace a function call inside of an ideal hook function with a jump and link/branch and link to our custom code we, instead of jumping to the the original specified function, jump to our custom code. We have an issue though, that original function call is no longer happening. What we can do however, is call that function as the first thing in our custom code. So if the jal/bl we are replacing is to ```foo()```, just call **foo()** as the first thing in your custom code. This approach can work well, but has a bit more set up. (*note, we DO use a jal/bl, not a j/b when replacing a function call. We DO want to update the return register, since we we're replacing a function call that would have also done that.*)
 This is a very basic visualization of the concept:
-![image](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/2eae007a-e94a-4d92-ae48-c30de2254e5d)
+![call_image](https://github.com/C0mposer/C-Game-Modding-Utility/blob/main/images/call%20hook.png?raw=true)
 
 
 TODO
