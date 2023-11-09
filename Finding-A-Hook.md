@@ -2,6 +2,7 @@ Depending on the platform your game is on, you will need to use different emulat
 
 ## Finding an every-frame hook
 
+## Different methods to replacing instruction in hook function
 ### Replacing the return from a function call
 Depending on the game platform's assembly language, a return from a function could look a few different ways:  
 - PS1/PS2/N64 (MIPS):
