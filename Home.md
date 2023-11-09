@@ -1,5 +1,6 @@
 ## Table of Contents:
 [Quick Start](Quick-Start)  
+[Extracting Game Contents](Extracting-Game-Contents)  
 [Finding a Hook](Finding-A-Hook)  
 [Finding a Codecave](google.com)  
 [Replacing functionality](google.com)  
