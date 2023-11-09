@@ -8,7 +8,8 @@ TODO
 ### Gamecube
 TODO
 
-## Different methods for replacing instruction in hook function
+## Replacing instruction in hook function
+There are a few different methods we can use to redirect the hook function to our custom code
 ### Replacing the return from a function call
 Depending on the game platform's assembly language, a return from a function could look a few different ways:  
 - PS1/PS2/N64 (MIPS):
