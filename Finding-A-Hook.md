@@ -1,6 +1,9 @@
 Depending on the platform your game is on, you will need to use different emulators/debuggers/tools in order to find a hook manually. So this tutorial will assume some knowledge on the reverse engineering tools available for your games console, as well as some assembly language.
 
 ## Finding an every-frame hook
+### PS1
+### PS2
+### Gamecube
 
 ## Different methods to replacing instruction in hook function
 ### Replacing the return from a function call
