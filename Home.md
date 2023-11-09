@@ -1,5 +1,5 @@
 ## Table of Contents:
-[Quick Start](google.com)  
+[Quick Start](Quick-Start)  
 [Finding a Hook](Finding-A-Hook)  
 [Finding a Codecave](google.com)  
 [Replacing functionality](google.com)  
