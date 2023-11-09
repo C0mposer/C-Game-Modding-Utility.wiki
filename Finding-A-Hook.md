@@ -8,7 +8,7 @@ TODO
 ### Gamecube
 TODO
 
-## Different methods to replacing instruction in hook function
+## Different methods for replacing instruction in hook function
 ### Replacing the return from a function call
 Depending on the game platform's assembly language, a return from a function could look a few different ways:  
 - PS1/PS2/N64 (MIPS):
