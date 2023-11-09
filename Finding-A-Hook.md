@@ -5,9 +5,9 @@ Depending on the platform your game is on, you will need to use different emulat
 ### Replacing the return from a function call
 Depending on the game platform's assembly language, a return from a function could look a few different ways:  
 - PS1/PS2/N64 (MIPS):
-```jr r```
+```jr ra```  
 - Gamecube/Wii (PPC):
-```br```
+```br```  
 What these instructions essentially do, is jump to the "return" register, which is stored when a function is called with a link. So it takes the program back to whatever called the function.  
 If we replace the return at the end of an ideal hook function with a jump/branch to our custom code we, instead of jumping back to the return register, jump to our custom code! What's nice about this approach, is that we aren't changing any important instructions. And since we aren't updating the return register, once our custom code returns at the very end, it will automatically jump back to where it needs to! (*note, this is why we don't use a jal/bl when replacing a return. We DON'T want to update the return register, since that is what makes this trick work*)
 This is a very basic visualization of the concept:
