@@ -6,5 +6,5 @@
 [Text-Editor Integration](google.com)  
 [RAM-Watch Integration](google.com)  
 [Wii Specific Setup](google.com)  
-[Replacing A Function](google.com)  
+[Replacing An Entire Function](google.com)  
 [Replacing Part of a Function](google.com)  
