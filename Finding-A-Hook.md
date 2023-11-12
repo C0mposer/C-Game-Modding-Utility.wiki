@@ -22,6 +22,10 @@ If we replace the return at the end of an ideal hook function with a jump/branch
 This is a very basic visualization of the concept:
 ![image](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/2eae007a-e94a-4d92-ae48-c30de2254e5d)
 
+Lets take a look at what is happening with the decompiled output in ghidra. Here is the VIWaitForRetrace function in a normal version of a Gamecube game:
+![image](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/2eae007a-e94a-4d92-ae48-c30de2254e5d)
+As you can see, it is just like if the VIWaitForRetrace function was calling our function every frame before returning. It's like magic!
+
 ### Replacing a function call
 Depending on the game platform's assembly language, a function call could look a few different ways:  
 - PS1/PS2/N64 (MIPS):
