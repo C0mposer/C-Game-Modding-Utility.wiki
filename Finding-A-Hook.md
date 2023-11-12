@@ -11,7 +11,7 @@ TODO
 ## Replacing instruction in hook function
 There are a few different methods we can use to redirect the hook function to our custom code
 
-### Replacing the return
+### 1. Replacing the return
 Depending on the game platform's assembly language, a return from a function could look a few different ways:  
 - PS1/PS2/N64 (MIPS):
 ```jr ra```  
@@ -28,7 +28,7 @@ Here is the VIWaitForRetrace function in a normal version of a Gamecube game, co
 ![image](https://github.com/C0mposer/C-Game-Modding-Utility/blob/main/images/b%20replace%20ghidra.png?raw=true)
 As you can see in the modified version, it is just like if the VIWaitForRetrace function was calling our custom function every time before returning. It's like magic!
 
-### Replacing a function call
+### 2. Replacing a function call
 Depending on the game platform's assembly language, a function call could look a few different ways:  
 - PS1/PS2/N64 (MIPS):
 ```jal```  
