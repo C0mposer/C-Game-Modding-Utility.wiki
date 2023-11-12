@@ -11,5 +11,11 @@ You will then choose a folder to extract the game contents to.
 Now inside of the folder you chose you will have a **sys/** folder, with a **main.dol** file. This is the main executable. This is what you choose as the main executable in the utility.
 
 ## Rebuilding
-Once you have a compiled your mod, you can build a patched version of **main.dol**. Once you have built it, you can replace the original main.dol in the folder you extracted, with the patched **main.dol** you just build. Make sure it is named the same. You should now be able to launch this folder as a game, by simply dragging main.dol onto the dolphin window.  
+Once you have a compiled your mod, you can build a patched version of **main.dol**. Once you have built it, you can replace the original main.dol in the folder you extracted, with the patched **main.dol** you just built. Make sure it is named the same.  
+You should now be able to launch this folder as a game, by simply dragging main.dol onto the dolphin window.   
 You can also rebuild to an ISO if you select the main.dol in the main dolphin window, and choose **Convert to File**
+
+## Auto Hook for Wii
+The utility tries to automatically find osSleepThread in the chosen Wii game to hook into.
+
+It works in most cases, however in *some* cases, the game may not have this exact function, or it may be loaded into multiple locations. In any case where the auto hook doesn't work, you can manually find one instead.
