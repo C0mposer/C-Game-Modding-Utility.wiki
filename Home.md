@@ -3,7 +3,7 @@
 [Extracting Game Contents](Extracting-Game-Contents)  
 [Finding a Hook](Finding-A-Hook)  
 [Finding a Code Cave](Finding-A-Code-Cave)  
-[Text-Editor Integration](google.com)  
+[Text-Editor Integration](Text-Editor-Integration)  
 [RAM-Watch Integration](google.com)  
 [Wii Specific Setup](Wii-Specific-Setup)  
 [Replacing An Entire Function](google.com)  
