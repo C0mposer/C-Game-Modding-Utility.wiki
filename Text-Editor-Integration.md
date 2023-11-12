@@ -15,7 +15,7 @@ If you hit your Build hotkey (Ctrl + Shift + B by default) you will be presented
 
 ## Notepad++
 When opening in Notepad, it should automatically open your project folder as a workspace.  
-If you navigate to the .compile_scripts you will be presented with the compile & build options for your current mod.  
+If you navigate to the .compile_scripts folder, you will be presented with the compile & build options for your current mod.  
 ![notepad++](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/a214feb7-f53f-4fc8-80bb-914f44b8e1a2)  
 
 You can then right click on any of these .bat files, and run them  
