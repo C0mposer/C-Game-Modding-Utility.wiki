@@ -5,6 +5,6 @@
 [Finding a Code Cave](Finding-A-Code-Cave)  
 [Text-Editor Integration](google.com)  
 [RAM-Watch Integration](google.com)  
-[Wii Specific Setup](google.com)  
+[Wii Specific Setup](Wii-Specific-Setup)  
 [Replacing An Entire Function](google.com)  
 [Replacing Part of a Function](google.com)  
