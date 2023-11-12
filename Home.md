@@ -6,6 +6,6 @@
 [Text-Editor Integration](Text-Editor-Integration)  
 [RAM-Watch Integration](RAM-Watch-Integration)  
 [Wii Specific Setup](Wii-Specific-Setup)  
-[Binary Patches](Binary-Patches)
+[Binary Patches](Binary-Patches)  
 [Replacing An Entire Function](Replacing-An-Entire-Function)  
 [Replacing Part of a Function](Replacing-Part-of-a-Function)  
