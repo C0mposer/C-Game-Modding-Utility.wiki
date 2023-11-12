@@ -20,5 +20,5 @@ If you navigate to the .compile_scripts folder you will be presented with the co
 
 You can then right click on any of these .bat files, and run them  
 ![notepad run](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/f0c33885-7595-4e5d-9d3f-cc735ea6731e)  
-You can also assign these .bat files to **Run** tasks manually to run them with a hotkey  
+You can also assign these .bat files to **Run** tasks manually, to run them with a hotkey  
  
