@@ -26,7 +26,7 @@ This is a very basic visualization of the concept:
 Lets take a look at what is happening with the decompiled output of a hook function in Ghidra.  
 Here is the VIWaitForRetrace function in a normal version of a Gamecube game, compared to a modded version that uses it as a hook:
 ![image](https://github.com/C0mposer/C-Game-Modding-Utility/blob/main/images/b%20replace%20ghidra.png?raw=true)
-As you can see in the modified version, it is just like if the VIWaitForRetrace function was calling our custom function every time before returning. It's like magic!
+As you can see in the modified version, there is an extra function call at the bottom, to **FUN_803d9140**. This is the custom function being branched to in my code cave. So, it is just like if the VIWaitForRetrace function was calling my custom function every time before returning. It's like magic!
 
 ### 2. Replacing a function call
 Depending on the game platform's assembly language, a function call could look a few different ways:  
