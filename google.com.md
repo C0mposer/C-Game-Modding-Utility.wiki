@@ -1,5 +1,5 @@
 ## Overview  
-This utility currently doesn't have the ability to extract Wii ISO images, so you will have to use dolphin to extract the game to a folder, and then select the main.dol executable manually.
+This utility currently doesn't have the ability to extract or rebuild Wii ISO images, so you will have to use dolphin to extract the game to a folder, and then select the main.dol executable manually.
 ## Extracting Game ISO
 First, right click your game of choice in the game list in dolphin and choose **Properties**  
 ![image](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/3c18e6bc-1a56-4878-b194-12d499a29adb)  
