@@ -9,7 +9,7 @@
 [Binary Patches](Binary-Patches)  
 [Extracting Game Contents](Extracting-Game-Contents)  
 ### Using The Languages:
-[Using C to Interact With Symbols](Using-C-to-Interact-With-Symbols)  
+[Using C to Interact With In Game Symbols](Using-C-to-Interact-With-In-Game-Symbols)  
 [Using C++]()  
 [Using Zig]()  
 ### Advanced Hooking/Modification Techniques:
