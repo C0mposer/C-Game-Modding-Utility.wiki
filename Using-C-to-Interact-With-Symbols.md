@@ -44,7 +44,7 @@ void CustomFunction(void)
 This **in_game** method is a really just a shortcut I have added for this next method
 
 ## Manually defining the symbol, and using extern
-Inside of your project folder you should have a **.config/symbols** folder. Inside of it, there should a symbols.txt file, and a function_symbols.txt. These files gets passed to the linker before linking. This is where you can manually define symbols, with their addresses, to be assessable as extern variables/functions in your C/C++/Zig code. This is what an example symbols.txt file could look like:
+Inside of your project folder you should have a **.config/symbols** folder. Inside of it, there should a **symbols.txt** file, and a **function_symbols.txt**. These files gets passed to the linker before linking. This is where you can manually define symbols, with their addresses, to be assessable as extern variables/functions in your C/C++/Zig code. This is what an example symbols.txt file could look like:
 ```
 current_buttons = 0x005494C0;
 gems = 0x00502008;
