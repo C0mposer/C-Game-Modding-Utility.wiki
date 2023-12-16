@@ -108,6 +108,7 @@ Vec3* player_position_ptr = 0x8080DC00;
 //In Game Functions
 int (*ReturnCompletionPercentage_ptr)(void) = 0x800501C0; 
 void (*DrawText_ptr)(char* text_string, int x, int y) = 0x80048250;
+```
 
 Once you have created pointers that point to the variables/functions you can use them in your code by dereferencing them:
 ```c
