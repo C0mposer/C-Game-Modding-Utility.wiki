@@ -10,7 +10,9 @@ Depending on the platform your game is on, you will need to use different emulat
 TODO
 ### PS2
 TODO
-### Gamecube
+### Gamecube/Wii
+TODO
+### N64
 TODO
 
 ## Replacing instruction in hook function
