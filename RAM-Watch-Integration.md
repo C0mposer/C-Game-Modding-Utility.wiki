@@ -1,3 +1,3 @@
 ## Bizhawk Ramwatch Integration
 
-## Cheatengine Cheat-Table Integration
+## Cheat Engine Cheat-Table Integration
