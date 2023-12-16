@@ -55,7 +55,7 @@ ReturnCompletionPercentage = 0x800501C0;
 DrawText = 0x80048250;
 ```
 
-Once you have defined symbols in the text files, you can use extern them in your C code like so:
+Once you have defined symbols in the text files, you can use extern them in your C/C++ code like so:
 ```c
 typedef struct Vec3
 {
