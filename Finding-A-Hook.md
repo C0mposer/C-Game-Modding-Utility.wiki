@@ -1,4 +1,9 @@
-Depending on the platform your game is on, you will need to use different emulators/debuggers/tools in order to find a hook manually. So this tutorial will assume some knowledge on the reverse engineering tools available for your games console, as well as some assembly language.
+# Automatically Finding a Hook
+If you are modding a PS1, PS2, Gamecube, or Wii game you should be able to find an every-frame hook automatically. Simply click the **Try to automatically find hook** button at the top left of the utility, and you are done!
+![hook](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/46c038c1-7d63-4112-9cc5-e5a5729c0b3e)
+
+# Manually Finding a Hook
+Depending on the platform your game is on, you will need to use different emulators/debuggers/tools in order to find a hook manually. This tutorial will assume some knowledge on the reverse engineering tools available for your games console, as well as some assembly language.
 
 ## Finding an every-frame hook
 ### PS1
