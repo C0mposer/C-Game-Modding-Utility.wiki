@@ -126,5 +126,3 @@ void CustomFunction(void)
 }
 ```
 This approach has the downside of needing to dereference the symbols each time, and makes declaring function symbols trickier.
-
-```
