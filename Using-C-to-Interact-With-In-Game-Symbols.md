@@ -1,5 +1,5 @@
 # Symbols 
-Symbols are in game variables that you want to use, and in game functions you want to call. You can use memory seraching tools similar to Cheat Engine, in combination with debugging emulators and decompilation tools like Ghidra in order to find in game symbols. You can interact with these symbols in your code in a few different ways:
+Symbols are in game variables that you want to use & in game functions you want to call. You can use memory seraching tools similar to Cheat Engine, in combination with debugging emulators and decompilation tools like Ghidra in order to find in game symbols. You can interact with these symbols in your code in a few different ways:
 
 # Methods of Interacting with Symbols
 
