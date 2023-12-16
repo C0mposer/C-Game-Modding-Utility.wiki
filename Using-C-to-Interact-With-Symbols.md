@@ -4,6 +4,7 @@ Symbols are in game variables that you want to use, and in game functions you wa
 # Methods of Interacting with Symbols
 
 ## Using the **in_game** shortcut
+You can interact with in game variables and functions by simply declaring them with **in_game** before the type and name. You must then put the symbols in game memory address as a comment
 ```c
 typedef struct Vec3
 {
