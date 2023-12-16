@@ -46,11 +46,13 @@ This **in_game** method is a really just a shortcut I have added for this next m
 ## Manually defining the symbol, and using extern
 Inside of your project folder you should have a **.config/symbols** folder. Inside of it, there should a **symbols.txt**, and **function_symbols.txt** file. These files gets passed to the linker before linking. This is where you can manually define symbols, with their addresses, to be assessable as extern variables/functions in your C/C++/Zig code. This is what an example symbols.txt file could look like:
 ```
-current_buttons = 0x005494C0;
-gems = 0x00502008;
-gpPlayer = 0x004FA7F8;
-gpPlayerItem = 0x004FA7FC;
-gCreateLightGem = 0x002a2d80;
+coins = 0x8080DD84;
+lives = 0x8080DD86;
+jump_height = 0x8080DD00;
+player_position = 0x8080DC00;
+
+ReturnCompletionPercentage = 0x800501C0;
+DrawText = 0x80048250;
 ```
 
 Once you have defined symbols in the text files, you can use extern them in your C code like so:
