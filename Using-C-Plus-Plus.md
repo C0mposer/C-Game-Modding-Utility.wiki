@@ -1,4 +1,4 @@
-#extern "C"
+# extern "C"
 The ```extern "C"``` directive is used to ensure C ABI compatibility, and to ensure function names don't get mangled. It is required to be used a few places when doing code injection.  
 
 For example, you must declare the function that gets jumped to/called from your hook function as **extern "C"** since the asm file references the function name
@@ -10,7 +10,7 @@ extern "C" void CustomFunction(void)
 ```
 If you do not mark this function as extern "C", you will get a *undefined reference to `CustomFunction'* linker error.
 
-#Using C++ to Interact With In Game Symbols
+# Using C++ to Interact With In Game Symbols
 ## Using the **in_game** shortcut
 Similarly to in C, you can interact with in game variables and functions by simply declaring them with **in_game** before the type and name. You must then put the symbols in game memory address as a comment. However in C++ function symbols must be wrapped in an extern "C" block
 ```c
