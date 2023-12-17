@@ -10,7 +10,7 @@
 [Extracting Game Contents](Extracting-Game-Contents)  
 ### Using The Languages:
 [Using C to Interact With In Game Symbols](Using-C-to-Interact-With-In-Game-Symbols)  
-[Using C++]()  
+[Using C++](https://github.com/C0mposer/C-Game-Modding-Utility/wiki/Using-C-Plus-Plus)  
 [Using Zig]()  
 ### Advanced Hooking/Modification Techniques:
 [Replacing An Entire Function](Replacing-An-Entire-Function)  
