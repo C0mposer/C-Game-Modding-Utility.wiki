@@ -123,7 +123,7 @@ void (*DrawText_ptr)(char* text_string, int x, int y) = 0x80048250;
 Once you have created pointers that point to the variables/functions you can use them in your code by dereferencing them:
 ```c
 //Mod Code
-void CustomFunction(void) 
+extern "C" void CustomFunction(void) 
 {
     int (*percentage_ptr) = (*ReturnCompletionPercentage)();
     if ((*percentage_ptr) >= 50)
