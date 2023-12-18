@@ -159,7 +159,7 @@ public:
     int health;
 
     void IncreaseHealth(int amount) {
-        IncreaseHealthMethod(amount);
+        IncreaseHealthMethod(this, amount);
     }
 };
 
@@ -172,7 +172,6 @@ extern "C" {
 }
 
 // Usage
-Player* myPlayer = ...; // Obtain the player instance
-myPlayer->IncreaseHealth(10); // Call your class method to interact with in-game function
+main_player.IncreaseHealth(10); // Call your class method to interact with in-game function (which is a method)
 ```c 
-*Note: the first argument of the procedural function cannot be named this as this as its a keyword. Use something like **me** or **self** *  
+*Note: the first argument of the in_game function cannot be named **this** as **this** as its a keyword. Use something like **me** or **self** *  
