@@ -2,7 +2,7 @@
 ### Basics:
 [Quick Start](https://github.com/C0mposer/C-Game-Modding-Utility#quick-start)  
 [Code Caves](Code-Caves)  
-[Hooks](Finding-A-Hook)  
+[Hooks](Hooks)  
 ### Integrations/Other Features:
 [Text-Editor Integration](Text-Editor-Integration)  
 [RAM-Watch Integration](RAM-Watch-Integration)  
