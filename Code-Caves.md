@@ -8,7 +8,7 @@ Here is a visualization of the concept:
 
 https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/7c39b628-9620-4406-9f62-054f3823e82a
 
-In this example, I have compiled a moon jump mod, and it is being injected over some debug text at the address 0x803B99C0
+In this example, I have compiled a moon jump mod, and it is being injected over some debug text at the address 0x3B99C0 in the games executable
 
 
 
