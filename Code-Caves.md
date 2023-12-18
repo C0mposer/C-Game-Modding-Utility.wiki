@@ -6,7 +6,7 @@ This tool will compile your C/C++/Zig files, and inject the outputted binary fil
 
 Here is a visualization of the concept:  
 
-https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/8f3722f9-5782-46b6-8ee5-b077ee9e961d
+https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/7c39b628-9620-4406-9f62-054f3823e82a
 
 In this example, I have compiled a moon jump mod, and it is being injected over some debug text at the address 0x803B99C0
 
