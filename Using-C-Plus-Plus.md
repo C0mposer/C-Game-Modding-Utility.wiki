@@ -143,7 +143,8 @@ When using in_game with class instances in C++, it's important to understand the
 ## Data Members
 Declaring an instance of an in-game class with in_game allows you to directly access its data members as if they were part of your own code, like a C struct.  
 ## Class Methods
-Methods (member functions) of in-game classes are part of the game's compiled code. They really are just regular functions, with a this pointer as the first argument.  
+Methods (member functions) of in-game classes are part of the game's compiled code. They really are just regular functions, with a this pointer as the first argument.
+## In Game Methods
 You must define the methods you find in the game as regular in_game functions unassociated from the class. This is how it will usually show up in Ghidra anyways.  
 You can then define your own wrapper method that calls the in_game function procedurally, passing in the this pointer. This approach allows you to interact with the methods of classes you have reverse engineered in an intuitive way  
 Example:
