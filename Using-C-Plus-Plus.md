@@ -130,7 +130,7 @@ extern "C" void CustomFunction(void)
     {
         (*lives_ptr) = 99;
         (*jump_height_ptr) *= 2;
-        (*DrawText)("Mod Activated!", 10, 30);
+        (*DrawText_ptr)("Mod Activated!", 10, 30);
     }
     return;
 }
