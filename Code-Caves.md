@@ -18,6 +18,7 @@ Finding a code cave can be a real *needle in a haystack* searching experience. O
 ### Debug strings
 Debug strings are strings that were left behind by some functions that can throw errors, or functions that try to print things to the console. When scrolling through the games executable in a hex editor, look for common strings that indicate some kind of error/debug message. "Error", "Cannot find __" "Unable to locate ___" etc.
 
+For example, here is some debug text I can use as a codecave starting at 0x3b99c0 in this games executable
 ![hex editor2](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/03ac0cc5-8ece-4522-87d1-b37ae54ddfd3)
 
 
