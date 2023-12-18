@@ -137,5 +137,42 @@ extern "C" void CustomFunction(void)
 ```
 This approach has the downside of needing to dereference the symbols each time, and makes declaring function symbols trickier.
 
-# in_game classes?
-TODO
+# in_game Class Instances
+When using in_game with class instances in C++, it's important to understand the distinction between the class's data members and its methods.
+
+## Data Members
+Declaring an instance of an in-game class with in_game allows you to directly access its data members as if they were part of your own code, like a C struct.  
+## Class Methods
+Methods (member functions) of in-game classes are part of the game's compiled code and not located near the data members at all. You must define the methods of a class in the class declaration in your code.
+## Using Class Methods from the Game
+To interact with methods from within the game, you need to manually call the method as a procedural function with the this* manually. This is how it will usually show up in Ghidra anyways.  
+You can then define your own wrapper method that calls the in_game function. These wrappers will simply be methods you define that call the in-game functions and manually pass the this pointer.  
+This approach allows you to interact with the methods of classes you have reverse engineered in an intuitive way.
+Example:
+```c
+// Class Definition
+class Player {
+public:
+    int x;
+    int y;
+    int z;
+    int health;
+
+    void IncreaseHealth(int amount) {
+        IncreaseHealthMethod(amount);
+    }
+};
+
+// In Game Variables
+in_game Player main_player; //0x80050400
+
+// In Game Functions
+extern "C" {
+    in_game void IncreaseHealthMethod(Player* me, int amount); // 0x800015100
+}
+
+// Usage
+Player* myPlayer = ...; // Obtain the player instance
+myPlayer->IncreaseHealth(10); // Call your class method to interact with in-game function
+```c 
+*Note: the first argument of the procedural function cannot be named this as this as its a keyword. Use something like **me** or **self** *  
