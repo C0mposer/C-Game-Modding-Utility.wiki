@@ -29,4 +29,6 @@ Here is an example:
 ![Hex 0s](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/dfb24ed3-631f-4aed-a95a-21c4163b722b)
 
 # Ensuring the Code Cave Loads into RAM
-Once you have found a code cave in your games executable you must ensure the area gets loaded into RAM.
+Once you have found a code cave in your games executable you must ensure the area gets loaded into RAM. You can use the [memory searching tools](https://github.com/C0mposer/C-Game-Modding-Utility?tab=readme-ov-file#recommended-tools) to search for the bytes in the code cave, to see if they are in memory.
+
+![compare codecave](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/e5a8f45a-813e-4845-867d-94a41ed59dbf)
