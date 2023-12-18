@@ -15,7 +15,7 @@ TODO
 ### N64
 TODO
 
-## Replacing instruction in hook function
+## Redirecting hook function to custom code
 There are a few different methods we can use to redirect the hook function to our custom code
 
 ### 1. Replacing the return
