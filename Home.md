@@ -1,7 +1,7 @@
 ## Table of Contents:
 ### Basics:
 [Quick Start](https://github.com/C0mposer/C-Game-Modding-Utility#quick-start)  
-[Finding a Code Cave](Finding-A-Code-Cave)  
+[Finding a Code Cave](Code-Caves)  
 [Finding a Hook](Finding-A-Hook)  
 ### Integrations/Other Features:
 [Text-Editor Integration](Text-Editor-Integration)  
