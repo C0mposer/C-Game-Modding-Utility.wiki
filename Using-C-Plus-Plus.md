@@ -171,7 +171,7 @@ in_game Player main_player; //0x80050400
 // In Game Functions
 extern "C" 
 {
-    in_game void IncreaseHealthMethod(Player* me, int amount); // 0x800015100
+    in_game void IncreaseHealthMethod(Player* me, int amount); //0x800015100
 }
 
 // Usage
