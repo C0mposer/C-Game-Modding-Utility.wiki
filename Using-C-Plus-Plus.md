@@ -143,9 +143,7 @@ When using in_game with class instances in C++, it's important to understand the
 ## Data Members
 Declaring an instance of an in-game class with in_game allows you to directly access its data members as if they were part of your own code, like a C struct.  
 ## Class Methods
-Methods (member functions) of in-game classes are part of the game's compiled code and not located near the data members at all. You must define the methods manually.
-## Using Class Methods from the Game
-To interact with methods from within the game, you need to manually call the method as a procedural function with the this pointer manually. This is how it will usually show up in Ghidra anyways.  
+Methods (member functions) of in-game classes are part of the game's compiled code and not located near the data members at all. They really are just functions, with a this pointer as the first argument. You must define the functions as regular in_game functions unassociated from the class. This is how it will usually show up in Ghidra anyways.  
 You can then define your own wrapper method that calls the in_game function procedurally, passing in the this pointer.  
 This approach allows you to interact with the methods of classes you have reverse engineered in an intuitive way.
 Example:
@@ -157,7 +155,8 @@ public:
     int y;
     int z;
     int health;
-
+    
+    // Custom Wrapper Method
     void IncreaseHealth(int amount) {
         IncreaseHealthMethod(this, amount);
     }
@@ -175,3 +174,27 @@ extern "C" {
 main_player.IncreaseHealth(10); // Call your class method to interact with in-game function (which is a method)
 ```c 
 *Note: the first argument of the in_game function cannot be named **this** as **this** as its a keyword. Use something like **me** or **self** *  
+
+## Custom Class Methods
+Since methods are just function calls with an implicit this pointer, that means we can create custom methods that weren't in the original game as well.
+```c
+// Class Definition
+class Player {
+public:
+    int x;
+    int y;
+    int z;
+    int health;
+    
+    // Custom Wrapper Method
+    void MoonJump(int speed) {
+        this->y += speed;
+    }
+};
+
+// In Game Variables
+in_game Player main_player; //0x80050400
+
+// Usage
+main_player.MoonJump(10); // Call custom class method
+```c 
