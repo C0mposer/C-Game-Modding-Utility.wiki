@@ -33,6 +33,6 @@ Once you have found a code cave in your games executable **you must ensure the a
 
 ![compare codecave](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/e5a8f45a-813e-4845-867d-94a41ed59dbf)
 As you can see, in this example the code cave is at  
-0x432730 in the executable
-&
-0x80436630 in the games memory
+**0x432730** in the executable  
+&  
+**0x80436630** in the games memory  
