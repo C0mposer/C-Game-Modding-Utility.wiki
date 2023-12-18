@@ -23,5 +23,10 @@ For example, here is some debug text I can use as a codecave starting at 0x3b99c
 
 
 ### A list of 0's
+***Sometimes*** there can be a list of 0's used for padding in the games executable that still gets loaded into memory. If so, this could be used as a code cave. These can be harder to find in memory, unless you can search for the bytes before the 0's begin.
+
+Here is an example:
+![Hex 0s](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/dfb24ed3-631f-4aed-a95a-21c4163b722b)
 
 # Ensuring the Code Cave Loads into RAM
+Once you have found a code cave in your games executable you must ensure the area gets loaded into RAM.
