@@ -171,7 +171,10 @@ extern "C" {
 }
 
 // Usage
-main_player.IncreaseHealth(10); // Call your class method to interact with in-game function (which is a method)
+extern "C" void CustomFunction(void) 
+{
+    main_player.IncreaseHealth(10); // Call your class method to interact with in-game function (which is a method)
+}
 ``` 
 *Note: the first argument of the in_game function cannot be named **this** as **this** as its a keyword. Use something like **me** or **self***  
 
@@ -196,5 +199,8 @@ public:
 in_game Player main_player; //0x80050400
 
 // Usage
-main_player.MoonJump(10); // Call custom class method
+extern "C" void CustomFunction(void) 
+{
+    main_player.MoonJump(10); // Call custom class method
+}
 ```
