@@ -173,7 +173,7 @@ extern "C" {
 // Usage
 main_player.IncreaseHealth(10); // Call your class method to interact with in-game function (which is a method)
 ``` 
-*Note: the first argument of the in_game function cannot be named **this** as **this** as its a keyword. Use something like **me** or **self** *  
+*Note: the first argument of the in_game function cannot be named **this** as **this** as its a keyword. Use something like **me** or **self***  
 
 ## Custom Class Methods
 Since methods are just function calls with an implicit this pointer, that means we can create custom methods that weren't in the original game as well.
