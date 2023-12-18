@@ -149,7 +149,8 @@ This approach allows you to interact with the methods of classes you have revers
 Example:
 ```c
 // Class Definition
-class Player {
+class Player 
+{
 public:
     int x;
     int y;
@@ -157,7 +158,8 @@ public:
     int health;
     
     // Custom Wrapper Method
-    void IncreaseHealth(int amount) {
+    void IncreaseHealth(int amount) 
+    {
         IncreaseHealthMethod(this, amount);
     }
 };
@@ -166,7 +168,8 @@ public:
 in_game Player main_player; //0x80050400
 
 // In Game Functions
-extern "C" {
+extern "C" 
+{
     in_game void IncreaseHealthMethod(Player* me, int amount); // 0x800015100
 }
 
@@ -182,7 +185,8 @@ extern "C" void CustomFunction(void)
 Since methods are just function calls with an implicit this pointer, that means we can create custom methods that weren't in the original game as well.
 ```cpp
 // Class Definition
-class Player {
+class Player 
+{
 public:
     int x;
     int y;
@@ -190,7 +194,8 @@ public:
     int health;
     
     // Custom Method
-    void MoonJump(int speed) {
+    void MoonJump(int speed) 
+    {
         this->y += speed;
     }
 };
