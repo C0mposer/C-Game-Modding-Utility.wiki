@@ -12,9 +12,7 @@ In this example, I have compiled a moon jump mod, and it is being injected over 
 
 
 
-# Finding A Codecave
-
-## Looking in the Executable
+# Finding A Code Cave in the Executable
 Finding a code cave can be a real *needle in a haystack* searching experience. Often times, it's scrolling through the games executable in a hex editor until you find an area that looks promising. There are a few things you should be looking out for
 
 ### Debug strings
