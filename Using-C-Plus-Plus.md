@@ -78,7 +78,7 @@ extern int current_items[20];
 extern Vec3 player_position;   
 
 //In Game Functions
-extern
+extern "C" 
 {
     extern int ReturnCompletionPercentage(void); 	 	
     extern void DrawText(char* text_string, int x, int y);
