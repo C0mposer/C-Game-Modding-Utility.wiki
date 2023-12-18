@@ -15,4 +15,5 @@
 ### Advanced Hooking/Modification Techniques:
 [Replacing An Entire Function](Replacing-An-Entire-Function)  
 [Replacing Part of a Function](Replacing-Part-of-a-Function)  
+### Console Specific Setup
 [Wii Specific Setup](Wii-Specific-Setup)  
