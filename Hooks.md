@@ -45,7 +45,10 @@ This method involves replacing an actual function call inside of a hook function
 - Gamecube/Wii (PPC):
 ```bl```  
 What these instructions do is jump to a specified function, and then store the return register for returning later.  
-If we replace a function call with to instead be a function call to our custom code, with a jal/bl, we instead of calling the original function, we call our custom code. We have an issue though. That original function call is no longer happening, since we are just replacing it. What we can do however, is call that original function as the first thing, or last thing in our custom code! So if the jal/bl we are replacing is to ```foo()```, just call **foo()** as the first/last thing in your custom code.   
-This approach can work well, but has a bit more set up. (*note, we DO use a jal/bl, not a j/b when replacing a function call. We DO want to update the return register, since we do want to return back to whatever called the replaced function, since it has yet to return.*)
+If we replace a function call with to instead be a function call to our custom code, with a jal/bl, we instead of calling the original function, we call our custom code.  
+We have an issue though. That original function call is no longer happening, since we are just replacing it.   
+What we can do however, is call that original function as the first thing, or last thing in our custom code! So if the jal/bl we are replacing is to ```foo()```, just call **foo()** as the first/last thing in your custom code.  
+This approach can work well, but has a bit more set up.  
+(*note, we DO use a jal/bl, not a j/b when replacing a function call. We DO want to update the return register, since we do want to return back to whatever called the replaced function, since it has yet to return.*)  
 This is a very basic visualization of the concept:
 ![call_image](https://github.com/C0mposer/C-Game-Modding-Utility/blob/main/images/call%20hook.png?raw=true)
