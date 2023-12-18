@@ -2,7 +2,7 @@
 The ```extern "C"``` directive is used to ensure C ABI compatibility, and to ensure function names don't get mangled. It is required to be used a few places when doing code injection.  
 
 For example, you must declare the function that gets jumped to/called from your hook function as **extern "C"** since the asm file references the function name
-```
+```c
 extern "C" void CustomFunction(void) 
 {
     //Custom Code
