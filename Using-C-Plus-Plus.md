@@ -137,7 +137,7 @@ extern "C" void CustomFunction(void)
 ```
 This approach has the downside of needing to dereference the symbols each time, and makes declaring function symbols trickier.
 
-# in_game Class Instances
+# In Game Class Instances
 When using in_game with class instances in C++, it's important to understand the distinction between the class's data members and its methods.
 
 ## Data Members
