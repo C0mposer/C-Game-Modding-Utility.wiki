@@ -2,8 +2,8 @@ So we know how to hook into a function to call our own custom code, but how do w
 
 1. Find the address of any function you want to replace  
 2. Make that address a hook in your mod, with it's own .s file
-3. In the .s file you want to ```j/b``` jump/branch to a function in your own code to call instead of the original function.
-Anytime the game calls that original function, the first thing that will happens is we will jump to our own function, rendering the original useless.
+3. In the .s file you want to ```j/b``` jump/branch to a function in your own code.
+Anytime the game calls that original function, the first thing that will happens is we will jump to our own function, rendering the original code useless.
 
 ### An Example
 Lets say I want to replace this CalculateCompletionPercentage function I found in Ghidra with my own function that always returns 100  
