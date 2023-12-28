@@ -20,5 +20,7 @@ I'll make a hook in my mod called ***ReplaceCalcPercent*** and fill out it's inf
 Then, I'll create a ***replace_calc_percent.s*** file in my asm folder, that looks like this
 ```asm
 j MyReplacementFunction
-nop   # To ensure the next instruction in the original function doesn't run
+nop
 ```
+This will replace the first instruction of the original function with an jump instruction to a function from our code called ***MyReplacementFunction***  
+(*Note on MIPS there is a [Branch Delay Slot](https://en.wikipedia.org/wiki/Delay_slot#:~:text=The%20following%20example%20is%20MIPS%20I%20assembly%20code,%20showing%20both%20a%20load%20delay%20slot%20and%20a%20branch%20delay%20slot.), so we have to put a nop after the jump to ensure the next instruction in the original function doesn't run
