@@ -17,4 +17,8 @@ As we can see, the starting address of this function is ***8002bb20***.
 I'll make a hook in my mod called ***ReplaceCalcPercent*** and fill out it's info  
 ![ReplaceHook](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/c1d727b5-2973-439b-aaf3-d6ef1cde5ad3)
 
-Then, I'll edit the 
+Then, I'll create a ***replace_calc_percent.s*** file in my asm folder, that looks like this
+```asm
+j MyReplacementFunction
+nop   # To ensure the next instruction in the original function doesn't run
+```
