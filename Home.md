@@ -1,5 +1,6 @@
 ## Table of Contents:
 ### Basics:
+[Installing](Installing)  
 [Quick Start](https://github.com/C0mposer/C-Game-Modding-Utility#quick-start)  
 [Code Caves](Code-Caves)  
 [Hooks](Hooks)  
