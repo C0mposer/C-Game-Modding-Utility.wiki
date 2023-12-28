@@ -12,4 +12,4 @@
 5. Run ***```wine 'C & C++ Game Modding Utility.exe'```***
 
 #### Native
-I am working on a native linux port but it is currently not ready.     You can use wine to run this utility on linux for now, however.
+- I am working on a native linux port but it is currently not ready.     You can use wine to run this utility on linux for now, however.
