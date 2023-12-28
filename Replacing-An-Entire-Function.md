@@ -9,7 +9,12 @@ Anytime the game calls that original function, the first thing that will happens
 ### An Example
 Lets say I want to replace this CalculateCompletionPercentage function I found in Ghidra with my own function that always returns 100  
 ![image](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/eb83bdfa-5866-4276-8b8d-a6897e39fb9d)  
+  
 First, I'll look at the assembly to determine the functions address, by looking at it's first instruction  
 ![image](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/09b15a02-c242-4153-8d6f-2f35dce8003f)  
-As we can see, the starting address of this function is ***8002bb20***  
+As we can see, the starting address of this function is ***8002bb20***.  
+  
+I'll make a hook in my mod called ***ReplaceCalcPercent*** and fill out it's info  
+![ReplaceHook](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/c1d727b5-2973-439b-aaf3-d6ef1cde5ad3)
 
+Then, I'll edit the 
