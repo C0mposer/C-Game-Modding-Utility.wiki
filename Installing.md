@@ -1,10 +1,9 @@
-## Installing
-### Windows
+## Windows
 1. Download the [latest release](https://github.com/C0mposer/C-Game-Modding-Utility/releases/latest) 
 2. Extract the folder anywhere you like
 3. Run ***C & C++ Game Modding Utility.exe***
 
-### Linux
+## Linux
 #### Wine
 1. On debian/ubuntu systems open a terminal and run ***```sudo apt install wine```***  if you do not already have wine.
 2. Download the wine version of the [latest release](https://github.com/C0mposer/C-Game-Modding-Utility/releases/latest)
