@@ -19,6 +19,7 @@ I'll make a hook in my mod called ***ReplaceCalcPercent*** and fill out it's inf
 
 Then, I'll create a ***replace_calc_percent.s*** file in my asm folder, that looks like this
 ```asm
+# replace_calc_percent.s
 j MyReplacementFunction
 nop
 ```
@@ -27,6 +28,7 @@ This will replace the first instruction of the original function with an jump in
 
 Now, all we have to do is create a function called ***MyReplacementFunction*** in our codebase, and do whatever we want with it!
 ```c
+// main.c
 void MyReplacementFunction()
 {
     return 100;
