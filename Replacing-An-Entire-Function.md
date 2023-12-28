@@ -1,1 +1,15 @@
-TODO
+So we know how to hook into a function to call our own custom code, but how do we replace an entire function so that any time the game calls it, it calls our code instead and ***not*** the games code?
+
+1. Find the the first address of any function you want to replace  
+2. Make that address a hook in your mod, with it's own .s file
+3. In the .s file you want to ```j/b``` jump/branch to a function in your own code to call instead of the original function.
+Anytime the game calls that original function, the first thing that will happens is we will jump to our own function, rendering the original useless.
+
+### An Example
+Lets say I want to replace this CalculateCompletionPercentage function I found in Ghidra with my own function that always returns 100  
+![image](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/eb83bdfa-5866-4276-8b8d-a6897e39fb9d)
+\n
+First, I'll look at the assembly to determine it's starting address
+![image](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/09b15a02-c242-4153-8d6f-2f35dce8003f)
+As we can see, the starting address of this function is ***8002bb20***  
+
