@@ -9,7 +9,7 @@ Anytime the game calls that original function, the first thing that will happens
 ### An Example
 Lets say I want to replace this CalculateCompletionPercentage function I found in Ghidra with my own function that always returns 100  
 ![image](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/eb83bdfa-5866-4276-8b8d-a6897e39fb9d)  
-First, I'll look at the assembly to determine it's starting address  
+First, I'll look at the assembly to determine the functions address, by looking at it's first instruction  
 ![image](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/09b15a02-c242-4153-8d6f-2f35dce8003f)  
 As we can see, the starting address of this function is ***8002bb20***  
 
