@@ -18,7 +18,7 @@ I'll make a hook in my mod called ***ReplaceCalcPercent*** and fill out it's inf
 ![ReplaceHook](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/c1d727b5-2973-439b-aaf3-d6ef1cde5ad3)
 
 Then, I'll create a ***replace_calc_percent.s*** file in my asm folder, that looks like this
-```asm
+```py
 # replace_calc_percent.s
 j MyReplacementFunction
 nop
