@@ -31,7 +31,7 @@ Here is an example:
 # Ensuring the Code Cave Loads into RAM
 Once you have found a code cave in your games executable **you must ensure the area also gets loaded into RAM**. You can use the [memory searching tools](https://github.com/C0mposer/C-Game-Modding-Utility?tab=readme-ov-file#recommended-tools) to search for the bytes in the code cave, to find where it may exist in the games memory.
 
-![compare codecave](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/e5a8f45a-813e-4845-867d-94a41ed59dbf)
+![compare codecave](https://github.com/C0mposer/C-Game-Modding-Utility/blob/main/images/Codecave%202.png?raw=true)
 As you can see, in this example the code cave is at  
-- **0x432730** - in the executable   
-- **0x80436630** - in the games memory  
+- **0x80436630** - in the games memory 
+- **0x432730** - in the games executable   
