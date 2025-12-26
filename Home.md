@@ -17,8 +17,8 @@
 ### Core Features
 **Building & Compilation:**  
 [Compiling Your Code](Compiling-Your-Code)  
-[Code Size Analysis & Overflow Warnings](Code-Size-Analysis)  
 [Multi-Build Support](Multi-Build-Support) *(Managing NTSC-U, PAL, NTSC-J versions)*  
+[Code Size Analysis & Overflow Warnings](Code-Size-Analysis)  
 
 **ISO Management:**  
 [Building ISOs](Building-ISOs)  
