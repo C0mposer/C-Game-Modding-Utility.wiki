@@ -3,8 +3,7 @@
 ### Getting Started
 [Installing](Installing)  
 [Quick Start Guide](https://github.com/C0mposer/C-Game-Modding-Utility?tab=readme-ov-file#quick-start)  
-[First Mod Tutorial](First-Mod-Walkthrough)  
-[Project Structure Explained](Project-Structure)  
+[First Mod Tutorial](First-Mod-Walkthrough)   
 [Understanding Code Caves](Code-Caves)  
 [Understanding Hooks](Hooks)  
 [Working with Game Symbols](Using-C-to-Interact-With-In-Game-Symbols)  
@@ -13,6 +12,7 @@
 [GUI Overview](GUI-Overview)  
 [Command Line Interface (CLI)](Command-Line-Interface)  
 [Text Editor Integration](Text-Editor-Integration) *(VSCode, Sublime, Zed, Notepad++)*  
+[Project Structure Explained](Project-Structure)  
 
 ### Core Features
 **Building & Compilation:**  
