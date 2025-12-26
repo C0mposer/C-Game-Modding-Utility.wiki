@@ -23,14 +23,14 @@ Stores thee entire project configuration in JSON format
 ### src/
 Contains all your C/C++ mod code
 
-**Common files:**
+**Generated files:**
 - `main.c` - Contains `ModMain()` function by default
 
 ### include/
 Header files (.h) for declarations
 
-**Key file: symbols.h**
-Used to declare in game symbols (variables & functions)
+**Generated files:** 
+- `symbols.h` - Used to declare in game symbols (variables & functions)
 ```c
 // Declare in-game variables
 extern short player_health;
