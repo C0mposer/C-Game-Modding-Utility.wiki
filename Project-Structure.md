@@ -63,7 +63,7 @@ nop
 ### symbols/
 **Purpose:** Define memory addresses for in-game symbols
 
-**File naming:**
+**File name examples:**
 - `DEFAULT.txt` - Default build version
 - `NTSC.txt` - NTSC specific symbols
 - `PAL.txt` - PAL specific symbols
