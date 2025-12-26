@@ -26,25 +26,9 @@ Stores thee entire project configuration in JSON format
 - Platform settings
 - etc
 
-**Example:**
-```json
-{
-  "project_name": "MyProject",
-  "platform": "gamecube",
-  "build_versions": {
-    "NTSC-U": {
-      "game_id": "GM8E01",
-      "code_caves": [...],
-      "hooks": [...],
-      "active": true
-    }
-  }
-}
-```
-
-**When to edit:**
-- Usually edited through the GUI
-- Advanced users can manually edit if they want to avoid using the GUI
+**Editing**
+- Usually edited through the GUI, you should never have to edit this file manually
+- Advanced users can manually edit this file if they want to avoid using the GUI
 
 ## Source Code Folders
 
