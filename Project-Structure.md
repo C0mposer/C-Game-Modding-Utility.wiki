@@ -12,9 +12,7 @@ MyProject/
 └── .config/                    # Internal configuration
 ```
 
-## Core Files
-
-### .modproj File
+## .modproj File
 Stores thee entire project configuration in JSON format
 
 **Contains:**
