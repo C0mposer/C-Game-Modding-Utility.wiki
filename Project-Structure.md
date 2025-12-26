@@ -112,13 +112,13 @@ When you have multiple build versions (NTSC, PAL, etc.), your project structure 
 ```
 MyProject/
 ├── symbols/
-│   ├── NTSC.txt            # NTSC version symbols
-│   ├── PAL.txt             # European symbols
-│   └── J.txt          # Japanese symbols
+│   ├── NTSC.txt             # NTSC version symbols
+│   ├── PAL.txt              # European symbols
+│   └── J.txt                # Japanese symbols
 ├── asm/
-│   ├── AutoHook_NTSC.s     # Auto-hooks for NTSC version
-│   ├── AutoHook_PAL.s      # Auto-hooks for PAL version
-│   └── AutoHook_J.s   # Auto-hooks for JP version
+│   ├── AutoHook_NTSC.s      # Auto-hooks for NTSC version
+│   ├── AutoHook_PAL.s       # Auto-hooks for PAL version
+│   └── AutoHook_J.s         # Auto-hooks for JP version
 └── .config/
     └── game_files/
         ├── NTSC-U/          # Extracted US game
