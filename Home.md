@@ -11,7 +11,7 @@
 ### Overview
 [GUI Overview](GUI-Overview)  
 [Command Line Interface (CLI)](Command-Line-Interface)  
-[Text Editor Integration](Text-Editor-Integration) *(VSCode, Sublime, Zed, Notepad++)*  
+[Text Editor Integration](Text-Editor-Integration)  
 [Project Structure Explained](Project-Structure)  
 
 ### Core Features
