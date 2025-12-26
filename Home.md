@@ -23,8 +23,8 @@
 **ISO Management:**  
 [Building ISOs](Building-ISOs)  
 
-**Testing & Debugging:**  
-[Live Emulator Injection](Emulator-Injection)  
+**Emulator Injection:**  
+[Emulator Injection](Emulator-Injection)  
 
 ### Platform-Specific Guides  
 [PlayStation 1 Modding](PS1-Modding-Guide)  
