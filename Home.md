@@ -92,12 +92,6 @@
 [Code Size Overflow](Code-Size-Overflow)  
 [Symbol Not Found](Symbol-Not-Found)  
 
-### Reference  
-[CLI Command Reference](CLI-Reference)  
-[Complete Symbol Syntax](Symbol-Syntax-Reference)  
-[Compiler Toolchain Details](Toolchain-Reference)  
-[Keyboard Shortcuts Reference](Shortcuts-Reference)  
-[Project File Format (.modproj)](Modproj-Format)  
 
 ### Examples & Tutorials  
 [Example: Simple Health Mod](Example-Health-Mod)  
