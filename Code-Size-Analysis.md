@@ -11,10 +11,6 @@ After compiling, you may see a "Code Size Analysis" dropdown. This tracks how mu
 - Unoptimized code (`-O0`)
 - Inline functions (duplicated code)
 
-**Reduces size:**
-- `-Os` optimization flag
-- Reusing game functions
-
 ## Reducing Code Size
 
 ### 1. Use `-Os` Optimization
