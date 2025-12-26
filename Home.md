@@ -9,7 +9,7 @@
 [Understanding Hooks](Hooks)  
 [Working with Game Symbols](Using-C-to-Interact-With-In-Game-Symbols)  
 
-### Development Environment
+### Overviews
 [GUI Overview](GUI-Overview)  
 [Command Line Interface (CLI)](Command-Line-Interface)  
 [Text Editor Integration](Text-Editor-Integration) *(VSCode, Sublime, Zed, Notepad++)*  
