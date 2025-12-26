@@ -21,13 +21,13 @@ Stores thee entire project configuration in JSON format
 ## Source Code Folders
 
 ### src/
-**Purpose:** Contains all your C/C++ mod code
+Contains all your C/C++ mod code
 
 **Common files:**
-- `main.c` - Entry point, contains `ModMain()` function by default
+- `main.c` - Contains `ModMain()` function by default
 
 ### include/
-**Purpose:** Header files (.h) for declarations
+Header files (.h) for declarations
 
 **Key file: symbols.h**
 Used to declare in game symbols (variables & functions)
@@ -42,7 +42,7 @@ extern int GetCompletionPercent(void);
 ```
 
 ### asm/
-**Purpose:** Assembly (.s) files for hooks and low-level code
+Assembly (.s) files for hooks and low-level code
 
 **Auto-generated files:**
 - `AutoHook_<BUILD>.s` - Generated when you Auto-Detect a hook
