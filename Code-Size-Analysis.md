@@ -11,17 +11,7 @@ After compiling, you may see a "Code Size Analysis" dropdown. This tracks how mu
 - Unoptimized code (`-O0`)
 - Inline functions (duplicated code)
 
-## Reducing Code Size
-
-### 1. Use `-Os` Optimization
-
-**In GUI:** Build → Advanced → Optimization: Size
-
-**In CLI:** `mod_utility.exe compile --optimize=s`
-
-**Typical savings:** 20-40% smaller code
-
-### 3. Avoid Standard Library
+### Avoid Standard Library
 
 **Instead of:**
 ```c
@@ -34,6 +24,7 @@ printf("Score: %d", score);
 extern void DrawText(char* text, int x, int y);
 DrawText("Score: 100", 10, 10);
 ```
+Often time, even including just 1 standard library function will fill up an entire codecave. Look for these functions in your game, to reuse them, since it probably has what you're looking for already!
 
 ### 4. Minimize String Literals
 
