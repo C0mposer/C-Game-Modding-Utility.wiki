@@ -83,7 +83,7 @@ LoadLevel = 0x800501C0;
 **Tips:**
 - One symbol per line
 - Organize by category (variables, functions, etc.)
-- Comments with `/* */` are supported, but '//' comments are NOT supported
+- Comments with `*/ /*` are supported, but `//` comments are NOT supported
 
 ## Build Output Folders
 
