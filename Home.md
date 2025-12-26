@@ -9,11 +9,10 @@
 [Understanding Hooks](Hooks)  
 [Working with Game Symbols](Using-C-to-Interact-With-In-Game-Symbols)  
 
-### Overviews
+### Overview
 [GUI Overview](GUI-Overview)  
 [Command Line Interface (CLI)](Command-Line-Interface)  
 [Text Editor Integration](Text-Editor-Integration) *(VSCode, Sublime, Zed, Notepad++)*  
-[Keyboard Shortcuts & Hotkeys](Keyboard-Shortcuts)  
 
 ### Core Features
 **Building & Compilation:**  
