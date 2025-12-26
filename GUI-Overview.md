@@ -2,9 +2,6 @@
 ## Startup Window
 
 When you first launch the utility, you'll see the startup window:
-
-[Screenshot: Startup window]
-
 **Options:**
 - **Create New Project** - Start a fresh mod project
 - **Load Existing Project** - Open a `.modproj` file
