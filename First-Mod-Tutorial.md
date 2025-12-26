@@ -1,6 +1,3 @@
-## Overview
-This tutorial will guide you through creating your first mod from start to finish. By the end, you'll have a working mod that gives the player infinite health in your game of choice.
-
 ## Step 1: Create Your Project
 
 1. Launch `mod_utility.exe`
