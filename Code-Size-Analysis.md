@@ -32,11 +32,11 @@ Split code across caves if one is too small:
 
 **Example:**
 ```
-MainCave (2 KB):
+MainCave:
   - main.c
   - player.c
 
-OtherCave (1 KB):
+OtherCave:
   - cheats.c
   - cosmetics.c
 ```
