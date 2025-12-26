@@ -1,5 +1,5 @@
 # Automatically Finding a Hook Function
-If you are modding a PS1, PS2, Gamecube, or Wii game you should be able to find an every-frame hook automatically. Simply click the **Try to automatically find hook** button at the top left of the utility, and you are done!
+The program can try to find an every-frame hook automatically for you. Simply click the **Auto-Detect Hook** button in the *Hook Injection* tab of the utility, and choose one! (First is most reliable)
 ![hook](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/46c038c1-7d63-4112-9cc5-e5a5729c0b3e)
 
 # Manually Finding a Hook Function
