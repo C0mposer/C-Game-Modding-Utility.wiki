@@ -27,13 +27,13 @@ typedef struct Vec3
     int x, y, z;
 }Vec3;
 
-//In Game Variables
+// Variables
 extern short coins; 	 	
 extern short lives; 	 	
 extern int jump_height;	
 extern Vec3 player_position;   
 
-//In Game Functions
+// Functions
 extern int ReturnCompletionPercentage(void); 	 	
 extern void DrawText(char* text_string, int x, int y);
 
