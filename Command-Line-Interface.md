@@ -1,5 +1,3 @@
-## Global Options
-
 ```bash
 mod_utility.exe [COMMAND] [OPTIONS]
 ```
