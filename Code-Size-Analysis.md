@@ -26,30 +26,6 @@ DrawText("Score: 100", 10, 10);
 ```
 Often time, even including just 1 standard library function will fill up an entire codecave. Look for these functions in your game, to reuse them, since it probably has what you're looking for already!
 
-### 4. Minimize String Literals
-
-**Bad:**
-```c
-DrawText("Very long string that takes up lots of space", 10, 10);
-```
-
-**Better:**
-```c
-DrawText("Short", 10, 10);
-```
-
-### 5. Use Smaller Data Types
-
-**Instead of:**
-```c
-int enabled = 1;  // 4 bytes
-```
-
-**Use:**
-```c
-char enabled = 1;  // 1 byte
-```
-
 ## Multiple Codecaves
 
 Split code across caves if one is too small:
