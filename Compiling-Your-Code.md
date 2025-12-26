@@ -1,6 +1,6 @@
 # Compiling Your Code
 
-## Quick Start
+## How to Compile
 
 **GUI:** Click **Compile** in Build tab  
 **CLI:** `mod_utility.exe compile [PROJECT]`
