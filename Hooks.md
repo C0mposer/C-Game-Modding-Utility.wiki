@@ -1,6 +1,5 @@
 # Automatically Finding a Hook Function
 The program can try to find an every-frame hook automatically for you. Simply click the **Auto-Detect Hook** button in the *Hook Injection* tab of the utility, and choose one! (First is most reliable)
-![hook](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/46c038c1-7d63-4112-9cc5-e5a5729c0b3e)
 
 # Manually Finding a Hook Function
 Depending on the platform your game is on, you will need to use different emulators/debuggers/tools in order to find a hook manually. This tutorial will assume some knowledge on the reverse engineering tools available for your games console, as well as some assembly language.
