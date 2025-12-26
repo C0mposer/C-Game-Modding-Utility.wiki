@@ -3,8 +3,8 @@
 ### Getting Started
 [Installing](Installing)  
 [Quick Start Guide](https://github.com/C0mposer/C-Game-Modding-Utility?tab=readme-ov-file#quick-start)  
-[Project Structure Explained](Project-Structure)  
 [Your First Mod - Complete Walkthrough](First-Mod-Walkthrough)  
+[Project Structure Explained](Project-Structure)
 [Understanding Code Caves](Code-Caves)  
 [Understanding Hooks](Hooks)  
 [Working with Game Symbols](Using-C-to-Interact-With-In-Game-Symbols)  
