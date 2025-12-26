@@ -14,16 +14,6 @@ MyProject/
 
 ## .modproj File
 Stores thee entire project configuration in JSON format
-
-**Contains:**
-- Build version
-- Code cave definitions 
-- Hook definitions
-- Binary patches
-- Compiler flags
-- Platform settings
-- etc
-
 **Editing**
 - Usually edited through the GUI, you should never have to edit this file manually
 - Advanced users can manually edit this file if they want to avoid using the GUI
