@@ -4,7 +4,7 @@ When you create a new project, this is the folder structure that gets generated:
 
 ```
 MyProject/
-├── MyProject.modproj          # Project configuration file
+├── MyProject.modproj           # Project configuration file
 ├── src/                        # C/C++ source files
 ├── asm/                        # Assembly files
 ├── include/                    # Header files
