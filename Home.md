@@ -84,7 +84,7 @@
 **Performance:**  
 [Reducing Code Size](Code-Size-Optimization)  
 
-### 🔧 Troubleshooting  
+### Troubleshooting  
 [Common Issues & Solutions](Common-Issues)  
 [Compilation Errors](Compilation-Errors)  
 [Linking Errors](Linking-Errors)  
@@ -110,7 +110,7 @@
 [Can I Use External Libraries?](FAQ-Libraries)  
 [How Do I Distribute My Mod?](FAQ-Distribution)  
 
-### 🤝 Community  
+### Community  
 [Contributing to This Tool](Contributing)  
 [Reporting Bugs](Reporting-Bugs)  
 [Feature Requests](Feature-Requests)  
