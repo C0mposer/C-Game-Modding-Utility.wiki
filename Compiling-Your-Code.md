@@ -2,7 +2,7 @@
 
 ## Quick Start
 
-**GUI:** Click **Compile** in Build tab
+**GUI:** Click **Compile** in Build tab  
 **CLI:** `mod_utility.exe compile [PROJECT]`
 
 ## Incremental Compilation
