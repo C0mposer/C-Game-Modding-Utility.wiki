@@ -88,10 +88,11 @@ LoadLevel = 0x800501C0;
 ## Build Output Folders
 
 ### build/
-**Purpose:** This gets generated when you build an ISO or xdelta file.
+This gets generated when you build an ISO or xdelta file.
 
+## Internal Folders
 ### .config/
-**Purpose:** Internal utility configuration and caches
+Internal utility configuration and caches
 
 **Subfolders:**
 
