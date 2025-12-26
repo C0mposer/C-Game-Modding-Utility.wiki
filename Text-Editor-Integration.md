@@ -1,7 +1,5 @@
 ## Overview
 You can automatically integrate your currently selected project with common code editors by clicking the **Text Editor** tab
-![image](https://github.com/C0mposer/C-Game-Modding-Utility/assets/78276528/da8741d5-3ef2-4214-a56a-3d8196cf24ab)
-It will automatically open the editor with your project folder as a workspace, and generate tasks to compile, build, & inject from within the editor.
 
 ## VSCode
 When opening in VSCode, it should automatically open your project folder as a workspace.  
