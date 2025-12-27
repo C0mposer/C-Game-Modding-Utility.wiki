@@ -1,6 +1,6 @@
 # Different Code Formats
 
-You can export your mod as multiple different code formats
+You can export your mod as multiple different code formats  
 **PS1:**  
 - GameShark Code  
   
