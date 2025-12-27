@@ -28,7 +28,7 @@ You'll be presented with the different code formats supported by the current bui
 - Use PS2RD for real hardware  
   
 **GC/Wii:**  
-- Use Action Replay for unlimited code size on dolphin  
+- Use Action Replay for dolphin, as it has an unlimited code size
 - Use Gecko if on Wii, as it's widely supported by many homebrew game loaders
 
 ## Preformance
