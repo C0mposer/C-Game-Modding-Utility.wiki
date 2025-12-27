@@ -28,8 +28,8 @@ You'll be presented with the different code formats supported by the current bui
 - Use PS2RD for real hardware  
   
 **GC/Wii:**  
-- Use Action Replay for best unlimited code size on dolphin  
-- Use Gecko if using on real hardware
+- Use Action Replay for unlimited code size on dolphin  
+- Use Gecko if on Wii, as it's widely supported by many homebrew game loaders
 
 ## Preformance
 Some of these code formats work by copying your mod code into the correct locations **every frame**.  
