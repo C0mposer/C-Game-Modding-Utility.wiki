@@ -33,7 +33,7 @@ This is what the PS1 template uses.
   
 ---
 
-### Kernel Memory Areas
+### Kernel Memory Areas (Available in ALL Games)
 
 There are a few free areas in the Kernel area of memory.  
   
