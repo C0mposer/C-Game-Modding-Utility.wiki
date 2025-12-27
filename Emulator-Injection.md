@@ -5,8 +5,8 @@ This tool allows you to inject your mod directly into a supported emulator's RAM
 ### PlayStation 1
 - **PCSX-Redux**  (recommended)
 - **DuckStation** (recommended)
-- **BizHawk** *2.6.1 only*
-- **Mednafen** *1.29, 1.31 only*
+- **BizHawk** (*version 2.6.1 only*)
+- **Mednafen** (*version 1.29, 1.31 only*)
 
 ### PlayStation 2
 - **PCSX2**
