@@ -8,7 +8,8 @@ This can come in handy for a few reasons:
 ## How to use
 To open the Assembly Viewer, click **Tools->Assembly Viewer**  
   
-On the left, you will see a list of all the functions from your source code, disassembled.  
+On the left, you will see a list of all the functions from your source code, disassembled.
+    
 At the top you can sort alphabetically, or by instruction count to see the largest functions first.  
 You can also search for function names at the top.  
   
