@@ -22,12 +22,18 @@ Before injecting, there are some settings you must turn on in each emulator.
 (You must do this every time!)   
 
 ### PCSX2
-**Modern PCSX2:**  
+#### Modern PCSX2:
 You must enable PINE before injecting into modern versions of PCSX2  
 - A. Show advanced settings by clicking: **Tools->Show Advanced Settings**  
 - B. Navigate to advanced settings by clicking: **Settings->Emulation**, the click on the **Advanced** tab on the left.  
 - C. Enable PINE by scrolling down, and click the **Enable** checkbox underneath **PINE Settings**
 - D. Make sure **Slot** is set to **28011**
+
+#### PCSX2 V1.6.0:
+With this version of PCSX2, you can only inject when in interpreter mode.
+- A. Click **Config->Emulation Settings
+- B. Under **EmotionEngine**, click **Interpreter**.
+(Emulation will lag when in interpreter mode. For this reason, I highly recommend using modern versions of PCSX2 for injection.)  
 
 ### PCSX-Redux
 You must change a few settings in PCSX-Redux to allow injection:
