@@ -108,5 +108,5 @@ printf_syscall:
 TODO
 
 ## Useful resources
-[PS1 BIOS Documentation](https://psx-spx.consoledev.net/kernelbios/)
+[PS1 BIOS Documentation](https://psx-spx.consoledev.net/kernelbios/)  
 [PSYQ Library Reference](https://psx.arthus.net/sdk/Psy-Q/DOCS/LIBREF46.PDF)
