@@ -3,6 +3,7 @@
 ## How to Compile
 
 **GUI:** Click **Compile** in Build tab  
+  
 **CLI:** `mod_utility.exe compile [PROJECT]`
 
 ## Incremental Compilation
