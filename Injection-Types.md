@@ -5,7 +5,7 @@ When creating a codecave, you'll see "Injection Type" with 3 options:
 
 ## Inject Into Existing File
 
-**Most common method.** Patches your code directly into a chosen game file.  
+**Most common.** Patches your code directly into a chosen game file.  
   
 You'll use this, when you want to inject code into a file that gets loaded into memory
 
