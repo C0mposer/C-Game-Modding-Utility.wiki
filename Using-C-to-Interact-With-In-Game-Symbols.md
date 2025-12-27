@@ -6,7 +6,7 @@ You can use memory searching tools in combination with debugging emulators and d
 
 # Methods of Interacting with Symbols
 
-## Symbols file
+## Symbols file (Prefered)
 Inside of your project folder you should have a **symbols/** folder. Inside of it, there should 1 or more symbols files. The default is **"DEFAULT.txt"** These files gets passed to the linker. This is where you can manually define symbols with their memory addresses, to be assessable as extern variables/functions in your C/C++ code. This is what an example symbols file could look like:
 ```
 /* Variables */
@@ -53,7 +53,7 @@ void ModMain(void)
 }
 ```
 
-## Directly using a pointer in your code
+## Directly using a pointer
 If you want to avoid passing symbols to the linker to use symbols in your codebase, you can create pointers that contain the memory addresses to the symbols you want to use, and dereference to get to the data.
 ```c
 typedef struct Vec3
@@ -87,4 +87,9 @@ void CustomFunction(void)
     return;
 }
 ```
-This approach has the downside of needing to dereference the symbols each time, and makes declaring function symbols trickier. It also makes managing multi-build projects harder, as you'd have to use preprocessor defines for each build version address.
+This approach has a few downsides: 
+- A. You need to dereference the symbols each time, and if the symbol itself is a pointer, you'd have to dereference twice. It can get messy. 
+- B. It makes declaring function symbols trickier. 
+- C. It makes managing multi-build projects harder, as you'd have to use preprocessor defines for each build version address.
+  
+In my opinion, I'd avoid using this approach unless you're just quickly trying to test something.
