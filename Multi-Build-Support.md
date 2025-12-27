@@ -1,5 +1,6 @@
 
 With different Build Versions, you can make a mod for multiple game versions (PS2_NTSC, PS2_PAL, Gamecube_NTSC, etc.) in a single project.  
+\n  
 Or, you might just want different build version for the same game version! (Debug_Build, Full_Release_Build, etc)
 
 Different game versions require:
