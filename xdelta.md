@@ -21,6 +21,6 @@ projects/MyProject/build/ModdedGame_<BUILD_NAME>.xdelta
 
 People who download your xdelta patch can patch their game using a variety of tools, but there are some popular ones online:
 
-https://kotcrab.github.io/xdelta-wasm/
-https://www.romhacking.net/patch/
-https://hack64.net/tools/patcher.php
+https://kotcrab.github.io/xdelta-wasm/  
+https://www.romhacking.net/patch/  
+https://hack64.net/tools/patcher.php  
