@@ -90,6 +90,6 @@ void CustomFunction(void)
 This approach has a few downsides: 
 - A. You need to dereference the symbols each time, and if the symbol itself is a pointer, you'd have to dereference twice. It can get messy. 
 - B. It makes declaring function symbols trickier. 
-- C. It makes managing multi-build projects harder, as you'd have to use preprocessor defines for each build version address.
+- C. It makes managing multi-build projects harder, as you'd have to use preprocessor defines for each build version symbol address.
   
 In my opinion, I'd avoid using this approach unless you're just quickly trying to test something.
