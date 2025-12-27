@@ -1,7 +1,3 @@
-Understanding the difference between **memory addresses** and **file address** is important.
-
-## The Basic Concept
-
 **Memory Address:** Where code/data is loaded in RAM when the game runs  
   
 **File Address:** Where code/data is stored in the game file on disk  
