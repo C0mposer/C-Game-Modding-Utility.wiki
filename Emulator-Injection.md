@@ -32,7 +32,7 @@ You must enable PINE before injecting into modern versions of PCSX2
 #### PCSX2 V1.6.0:
 With this version of PCSX2, you can only inject when in interpreter mode.
 - A. Click **Config->Emulation Settings
-- B. Under **EmotionEngine**, click **Interpreter**.
+- B. Under **EmotionEngine**, click **Interpreter**.  
 (Emulation will lag when in interpreter mode. For this reason, I highly recommend using modern versions of PCSX2 for injection.)  
 
 ### PCSX-Redux
