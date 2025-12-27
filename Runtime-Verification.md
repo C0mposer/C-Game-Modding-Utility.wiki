@@ -58,4 +58,5 @@ Use this to find where memory data exists in the game file.
 
 **Use this tool when:**
 - Your game doesn't have a section map, or known file offset
+- Your mod works when injecting into an emulator, but not when building an ISO
 - The game crashes and you suspect incorrect memory addresses/file addresses
