@@ -37,10 +37,10 @@
 [Creating Cheat Codes](Cheat-Code-Export) *(Gecko, Action Replay, GameShark)*     
 
 ### Platform-Specific Topics
-[PlayStation 1 Modding](PS1-Modding-Guide)  
-[PlayStation 2 Modding](PS2-Modding-Guide)  
-[GameCube Modding](GameCube-Modding-Guide)  
-[Wii Modding](Wii-Modding-Guide)  
+[PlayStation 1](PS1 Information)  
+[PlayStation 2](PS2 Information)  
+[GameCube](GameCube Information)  
+[Wii](Wii Information)  
 
 ### C/C++ Topics
 [Using C++](Using-C-Plus-Plus)  
@@ -54,8 +54,7 @@
 [Hook Macros](Hook-Macros) *(C macros that generate hooks)*  
 [Replacing An Entire Function](Replacing-An-Entire-Function)  
 
-
-**Performance:**  
+### Performance
 [Reducing Code Size](Code-Size-Optimization)  
 
 ### FAQ  
