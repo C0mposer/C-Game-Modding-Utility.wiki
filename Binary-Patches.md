@@ -30,6 +30,6 @@ Open **Modifications->Binary Patch Injection**
 
 **Step 4: Save**
 
-**File formats:**
+## File formats
 - Any file type works (`.bin`, `.bmp`, `.txt`, etc.)
 - Game must understand the data in the file
