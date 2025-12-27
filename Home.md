@@ -19,7 +19,7 @@
 [Compilation](Compiling-Your-Code)  
 [Building ISOs](Building-ISOs)  
 [Emulator Injection](Emulator-Injection)  
-[Generating an Xdelta Patch](xdelta)
+[Generating an Xdelta Patch](xdelta)  
 [Code Size Analysis & Overflow Warnings](Code-Size-Analysis)  
 
 ### Built-in Tools  
