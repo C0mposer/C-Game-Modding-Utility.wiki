@@ -43,8 +43,9 @@ Add memory addresses manually to watch in real-time.
 
 Load symbols from your project's memory map to watch variables by name.  
   
-This can be quite useful, because it not only shows every in-game symbol you've added to your project, it also shows  
-global variables from your mod code.
+This can be quite useful, because it shows 2 things:
+- A. In-game symbols you've added to your project 
+- B. Global variables from your mod code.
 
 ### Loading Symbols
 
