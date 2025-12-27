@@ -31,7 +31,7 @@
 
 ### Advanced Topics  
 [Binary Patches](Binary-Patches)  
-[Memory Address VS File Address/Offset](File-Offset-Calculation)  
+[Memory Address VS File Address/Offset](Memory-Address-VS-File-Addres-Offset)  
 [Injection Types](Injection-Types)  
 [Disk File VS External File](External-File-Injection)  
 [Creating Cheat Codes](Cheat-Code-Export) *(Gecko, Action Replay, GameShark)*     
