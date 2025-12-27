@@ -8,15 +8,13 @@ This is usually automatically calculated through the game's Section Map.
 ## Section Maps
 The utility tries to **automatically builds a section map** when you load a game file:
 
-1. Parses your game's executable (DOL, ELF, etc)
+1. Parses the game file if it's an executable file (DOL, ELF, etc)
 2. Identifies all sections (.text, .data, etc.)
 3. Stores their file offsets and memory addresses
 4. Calculates the offset difference for each section
 
-***Usually*, you don't have to calculate manually.** The utility will find the file address, as long as you check the  
-**Auto-Calculate from Offset** checkbox, in any of the Modification tabs.
-
----
+***Usually*, you don't have to calculate manually.** The utility will find the file address automatically.  
+Simply check the **Auto-Calculate from Offset** checkbox in any of the Modification tabs, and it will fill in the file address.
 
 ## Sections Explained
 | **.text** | - This is where the game's code/functions lives. You're not silly for thinking .text is a strange name for this, I agree :)
