@@ -38,7 +38,7 @@ Let's say, some game has a `PLAYER.DAT` file that is encrypted, that you want to
 
 3. **Modifications:** Add your code/patches to `PLAYER_decrypted.DAT` in the Modifications tab
 
-4. **Build ISO:** Rebuild's the game ISO, but creates `build/patched_PLAYER_decrypted.DAT` as a separate file
+4. **Build ISO:** Rebuild's the game ISO, and creates `build/patched_PLAYER_decrypted.DAT` as a separate file
 
 5. **Re-encrypt:** Use whatever encryption tool is needed
    ```
