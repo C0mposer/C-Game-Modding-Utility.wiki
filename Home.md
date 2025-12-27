@@ -13,18 +13,13 @@
 [Command Line Interface (CLI)](Command-Line-Interface)  
 [Text Editor Integration](Text-Editor-Integration)  
 [Project Structure Explained](Project-Structure)  
-
-### Core Features
-**Building & Compilation:**  
-[Compilation](Compiling-Your-Code)  
 [Build Versions](Build-Versions)  
-[Code Size Analysis & Overflow Warnings](Code-Size-Analysis)  
 
-**ISO Management:**  
+### Core Features 
+[Compilation](Compiling-Your-Code)  
 [Building ISOs](Building-ISOs)  
-
-**Emulator Injection:**  
 [Emulator Injection](Emulator-Injection)  
+[Code Size Analysis & Overflow Warnings](Code-Size-Analysis)  
 
 ### Platform-Specific Guides  
 [PlayStation 1 Modding](PS1-Modding-Guide)  
