@@ -22,8 +22,7 @@ projects/MyProject/build/ModdedGame_<BUILD_VERSION>.iso
 
 ### GameCube
 **Tool:** gc_fst
-- Rebuilds FST (filesystem)
-- Supports .iso, .gcm, .ciso formats
+- Rebuilds .iso, .gcm, .ciso formats
 
 ### Wii
 **Tool:** Wiimms ISO Tools (wit)
