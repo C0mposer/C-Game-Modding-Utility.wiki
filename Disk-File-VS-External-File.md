@@ -45,7 +45,7 @@ Let's say, some game has a `PLAYER.DAT` file that is encrypted, that you want to
    encrypt.exe build/patched_PLAYER_decrypted.DAT PLAYER.DAT
    ```
 
-6. **Replace:** Manually rebuild the game with the re-encrypted, modified `PLAYER.DAT` 
+6. **Manually Rebuild:** Manually rebuild the game ISO with the re-encrypted, modified `PLAYER.DAT`
 
 ---
   
