@@ -11,7 +11,7 @@ You'll use this, when you want to inject code into a file that gets loaded into 
 
 ## Create New File On Disk
 
-Creates a new file on the disk during the ISO rebuild.  
+Creates a new file that contains the code for that codecave. Gets added to the disk during the ISO rebuild.  
   
 You still choose a memory address, because it assumes you will load this file from the disk into memory eventually.
 
