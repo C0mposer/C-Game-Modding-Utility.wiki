@@ -23,10 +23,11 @@
 [Code Size Analysis & Overflow Warnings](Code-Size-Analysis)  
 
 ### Built-in Tools  
-[Codecave Finder](Codecave-Finder)  
-[Memory Watch](Memory-Watch)  
-[Hex Differ](Hex-Differ)  
 [Assembly Viewer](Assembly-Viewer)  
+[Hex Differ](Hex-Differ)  
+[Codecave Finder](Codecave-Finder)  
+[Verification Tools](Verification-Tools)  
+[Memory Watch](Memory-Watch)   
 
 ### Advanced Topics  
 [Injection Types](Injection-Types)  
