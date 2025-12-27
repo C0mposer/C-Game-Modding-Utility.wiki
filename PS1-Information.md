@@ -45,17 +45,17 @@ and manually load it into memory at the correct location.
 #### Kernel Area 1
 **Start:** `0x8000A000`
 **End:** `0x8000B900`
-**Size:** `0x1900` (~6.2 KB)
+**Size:** `0x1900` 
 
 #### Kernel Area 2
 **Start:** `0x8000C000`
 **End:** `0x8000DF00`
-**Size:** `0x1F00` (~7.7 KB)
+**Size:** `0x1F00` 
 
 #### Kernel Area 3
 **Start:** `0x8000E400`
 **End:** `0x80010000`
-**Size:** `0x1C00` (~7 KB)
+**Size:** `0x1C00` 
 
 **How to use kernel areas:**
 1. **Create binary file on disk** with your code
