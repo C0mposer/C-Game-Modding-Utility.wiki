@@ -14,7 +14,7 @@ When creating a new PS1 project, the utility prompts you to apply the **PS1 Temp
   
 This template gets you up and running immediately. No manual codecave/hook setup needed  
   
-Keep in mind, the 0x750 byte codecave isn't very big, big is great for a starting point.
+Keep in mind, the 0x750 byte codecave isn't very big, but is great for a starting point.
   
 ## Free Memory Regions
 
