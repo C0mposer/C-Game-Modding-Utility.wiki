@@ -6,7 +6,7 @@ You can use memory searching tools in combination with debugging emulators and d
 
 # Methods of Interacting with Symbols
 
-## Symbols file (Prefered)
+## Symbols file (Preferred)
 Inside of your project folder you should have a **symbols/** folder. Inside of it, there should 1 or more symbols files. The default is **"DEFAULT.txt"** These files gets passed to the linker. This is where you can manually define symbols with their memory addresses, to be assessable as extern variables/functions in your C/C++ code. This is what an example symbols file could look like:
 ```
 /* Variables */
