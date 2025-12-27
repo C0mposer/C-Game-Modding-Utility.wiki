@@ -1,4 +1,5 @@
 The **Memory Watch** window lets you monitor and edit memory values in real-time while your game is running in an emulator.  
+  
 It is not as comprehensive as most emulator memory watches or cheat engine, but it has a few unique features.  
 
 **Open:** Tools->Memory Watch
