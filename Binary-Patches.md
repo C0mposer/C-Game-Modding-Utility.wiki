@@ -21,7 +21,7 @@ Open **Modifications->Binary Patch Injection**
 - 2. Select your file(s) to inject
 
 **Step 3: Configure Target**
-- 1. **Game File to Inject Into:** Choose target file from dropdown
+- 1. **Target Game File:** Choose target file from dropdown
 - 2. **Address in Memory:** Where to inject (e.g., `0x80045000`)
 - 3. **Address in File:** Auto-calculated or manual
 
