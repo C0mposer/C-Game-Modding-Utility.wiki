@@ -81,9 +81,9 @@ void ModMain()
 
     // OR
 
-    #if BUILD_NAME=NTSC
+    #if BUILD_NAME == NTSC
         printf("Mod for NTSC version!\n");
-    #elif BUILD_NAME=PAL
+    #elif BUILD_NAME == PAL
         printf("Mod for PAL version!\n");
 }
 ```
@@ -91,9 +91,9 @@ B. Check the build index
 ```c  
 void ModMain()
 {
-    #if BUILD=0
+    #if BUILD == 0
         printf("Mod for NTSC version!\n");
-    #elif BUILD=1
+    #elif BUILD == 1
         printf("Mod for PAL version!\n");
 }
 ```
@@ -108,9 +108,9 @@ void ModMain()
 
     // OR
 
-    #if PLATFORM=PS2
+    #if PLATFORM == PS2
         printf("Mod for PS2 version!\n");
-    #elif PLATFORM=GAMECUBE
+    #elif PLATFORM == GAMECUBE
         printf("Mod for GAMECUBE version!\n");
 }
 ```
