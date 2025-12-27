@@ -26,7 +26,7 @@
 [Assembly Viewer](Assembly-Viewer)  
 [Hex Differ](Hex-Differ)  
 [Codecave Finder](Codecave-Finder)  
-[Verification Tools](Verification-Tools)  
+[Runtime Verification](Runtime-Verification)  
 [Memory Watch](Memory-Watch)   
 
 ### Advanced Topics  
