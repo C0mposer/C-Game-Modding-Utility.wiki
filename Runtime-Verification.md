@@ -1,5 +1,5 @@
 The Runtime Verification tools connect to a running emulator, to help you check 2 things:
-- A. That codecaves are never written to, and are safe to use 
+- A. Verify codecaves are never written to, and are safe to use 
 - B. Verify that memory addresses and file offsets are correct.
 
 To open the Runtime Verification tools, click **Tools->Runtime Verification**
