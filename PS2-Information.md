@@ -22,7 +22,7 @@ Even though technically the entirety of that range is free, it's recommended to 
 Anything 0x000A0000 and onwards is pretty much fully safe, and is still a large area.  
 ---
 ## Using Kernel RAM for Codecaves
-1. **Create binary file on disk** with your code
+1. **[Create binary file on disk](https://github.com/C0mposer/C-Game-Modding-Utility/wiki/Injection-Types)** with your code
 2. **Load at runtime** using CD loading functions
 ---
 ## PS2 BIOS Syscalls
