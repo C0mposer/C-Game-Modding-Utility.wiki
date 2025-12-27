@@ -30,12 +30,11 @@
 [Memory Watch](Memory-Watch)   
 
 ### Advanced Topics  
-[Injection Types](Injection-Types)  
 [Binary Patches](Binary-Patches)  
-[Creating Cheat Codes](Cheat-Code-Export) *(Gecko, Action Replay, GameShark)*  
 [Memory Address VS File Address/Offset](File-Offset-Calculation)  
-[External File Injection](External-File-Injection)   
-[Understanding Game Executables](Understanding-Executables) *(ELF, DOL, PSX-EXE)*  
+[Injection Types](Injection-Types)  
+[Disk File VS External File](External-File-Injection)  
+[Creating Cheat Codes](Cheat-Code-Export) *(Gecko, Action Replay, GameShark)*     
 
 ### Platform-Specific Topics
 [PlayStation 1 Modding](PS1-Modding-Guide)  
