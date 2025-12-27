@@ -10,7 +10,7 @@ When creating a new PS1 project, the utility prompts you to apply the **PS1 Temp
 - **PS1 Header codecave** (~0x750 bytes at `0x8000B0B8`)
 - **Auto-detected hook**
 - **syscalls.s** - Assembly file with BIOS syscall for printf
-- **main.c** - Hello World example using `printf_syscall`
+- **main.c** - Hello World example`
   
 This template gets you up and running immediately. No manual codecave/hook setup needed  
   
