@@ -69,8 +69,8 @@ If compiling/building with the CLI, you can specify a build version with --build
 ## Conditional Compilation
 When compiling, the current build version & the current platform gets passed as a preprocessor #define in a few different ways.  
   
-These are the different ways you can check the current build version or platform in your code:
-A. Check the build name:
+These are the different ways you can check the current build version or platform in your code:  
+A. Check the build name:  
 ```c
 void ModMain()
 {
@@ -87,8 +87,8 @@ void ModMain()
         printf("Mod for PAL version!\n");
 }
 ```
-B. Check the build index
-```c
+B. Check the build index  
+```c  
 void ModMain()
 {
     #if BUILD=0
@@ -97,7 +97,7 @@ void ModMain()
         printf("Mod for PAL version!\n");
 }
 ```
-C. Check the platform name
+C. Check the platform name  
 ```c
 void ModMain()
 {
