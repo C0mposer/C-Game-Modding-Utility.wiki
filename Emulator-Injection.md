@@ -24,23 +24,23 @@ Before injecting, there are some settings you must turn on in each emulator.
 ### PCSX2
 **Modern PCSX2:**  
 You must enable PINE before injecting into modern versions of PCSX2  
-A. Show advanced settings by clicking: **Tools->Show Advanced Settings**  
-B. Navigate to advanced settings by clicking: **Settings->Emulation**, the click on the **Advanced** tab on the left.  
-C. Enable PINE by scrolling down, and click the **Enable** checkbox underneath **PINE Settings**
-D. Make sure **Slot** is set to **28011**
+- A. Show advanced settings by clicking: **Tools->Show Advanced Settings**  
+- B. Navigate to advanced settings by clicking: **Settings->Emulation**, the click on the **Advanced** tab on the left.  
+- C. Enable PINE by scrolling down, and click the **Enable** checkbox underneath **PINE Settings**
+- D. Make sure **Slot** is set to **28011**
 
 ### PCSX-Redux
 You must change a few settings in PCSX-Redux to allow injection:
-A. Go to **Configuration->Emulation**
-B. **Dynarec CPU** should be **Unchecked**
-C. **Enable Debugger** should be **Checked**
-D. **Enable Webserver** should be **Checked**
-E. The Web server port should be **8080**  
+- A. Go to **Configuration->Emulation**
+- B. **Dynarec CPU** should be **Unchecked**
+- C. **Enable Debugger** should be **Checked**
+- D. **Enable Webserver** should be **Checked**
+- E. The Web server port should be **8080**  
 
 ### DuckStation
 You must be on **Interpreter** to inject code into Duckstation  
-A. Go to **Settings->Console**  
-B. Under **CPU Emulation** change **Execution Mode** to **Interpreter (Slowest)**  
+- A. Go to **Settings->Console**  
+- B. Under **CPU Emulation** change **Execution Mode** to **Interpreter (Slowest)**  
 
 ### BizHawk
 Currently, you can only inject into BizHawk version 2.6.1. It should work out of the box.
