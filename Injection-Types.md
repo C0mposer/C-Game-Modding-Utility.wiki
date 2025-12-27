@@ -22,7 +22,8 @@ You still choose a memory address, because it assumes you will load this file fr
 ## Memory Only
 
 Only works with injecting into emulator RAM, and cheatcode generation.  
-Memory Only modifications do not get included during ISO rebuilds.
+  
+Memory Only modifications **do not get included during ISO rebuilds.**
 
 **Use when:**
 - Testing certain memory areas on emulator
