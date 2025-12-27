@@ -20,6 +20,7 @@
 [Building ISOs](Building-ISOs)  
 [Emulator Injection](Emulator-Injection)  
 [Generating an xdelta Patch](xdelta)  
+[Export Mod as Cheat Code](Cheat-Code-Export) *(Gecko, Action Replay, GameShark, etc)*  
 [Code Size Analysis & Overflow Warnings](Code-Size-Analysis)  
 
 ### Built-in Tools  
@@ -33,8 +34,7 @@
 [Binary Patches](Binary-Patches)  
 [Memory Address VS File Address/Offset](Memory-Address-VS-File-Address)  
 [Injection Types](Injection-Types)  
-[Disk File VS External File](Disk-File-VS-External-File)  
-[Export Mod as Cheat Codes](Cheat-Code-Export) *(Gecko, Action Replay, GameShark)*     
+[Disk File VS External File](Disk-File-VS-External-File)     
 
 ### Platform-Specific Topics
 [PlayStation 1](PS1-Information)  
