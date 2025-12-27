@@ -63,6 +63,7 @@ B. When adding a new build version, you can choose a build version to "Share Gam
 
 ## Switching Active Build
 In the Basic Settings tab, your Build Versions will be listed at the top to select from.  
+  
 If compiling/building with the CLI, you can specify a build version with --build=<BUILD_VERSION>  
 
 ## Conditional Compilation
