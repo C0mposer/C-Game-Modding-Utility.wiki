@@ -12,13 +12,6 @@ You must first connect to an emulator:
 3. Select your emulator from dropdown
 4. Click Connect
 
-**Supported emulators:**
-- Dolphin (GC/Wii)
-- PCSX2 (PS2)
-- DuckStation (PS1)
-- BizHawk 2.6.1 (PS1)
-- Mednafen 1.29/1.31 (PS1)
-
 ## Manual Watch Tab
 Add memory addresses manually to watch in real-time.
 
