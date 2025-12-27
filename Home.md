@@ -28,7 +28,15 @@
 [Hex Differ](Hex-Differ)  
 [Assembly Viewer](Assembly-Viewer)  
 
-### Platform-Specific Guides  
+### Advanced Topics  
+[Injection Types](Injection-Types)  
+[Binary Patches](Binary-Patches)  
+[Creating Cheat Codes](Cheat-Code-Export) *(Gecko, Action Replay, GameShark)*  
+[Memory Address VS File Address/Offset](File-Offset-Calculation)  
+[External File Injection](External-File-Injection)   
+[Understanding Game Executables](Understanding-Executables) *(ELF, DOL, PSX-EXE)*  
+
+### Platform-Specific Topics
 [PlayStation 1 Modding](PS1-Modding-Guide)  
 [PlayStation 2 Modding](PS2-Modding-Guide)  
 [GameCube Modding](GameCube-Modding-Guide)  
@@ -46,13 +54,6 @@
 [Hook Macros](Hook-Macros) *(C macros that generate hooks)*  
 [Replacing An Entire Function](Replacing-An-Entire-Function)  
 
-### Advanced Topics  
-[Injection Types](Injection-Types)  
-[Binary Patches](Binary-Patches)  
-[Creating Cheat Codes](Cheat-Code-Export) *(Gecko, Action Replay, GameShark)*  
-[Memory Address VS File Address/Offset](File-Offset-Calculation)  
-[External File Injection](External-File-Injection)   
-[Understanding Game Executables](Understanding-Executables) *(ELF, DOL, PSX-EXE)*  
 
 **Performance:**  
 [Reducing Code Size](Code-Size-Optimization)  
