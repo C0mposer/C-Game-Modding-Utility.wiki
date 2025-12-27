@@ -1,6 +1,7 @@
 
 After compiling, you may see a "Code Size Analysis" dropdown. This tracks how much space your mod code is taking up in your codecave(s)  
-This is based on the "Size" you have defined for each codecave. If you didn't put a size, you wont see it in the size analysis.  
+   
+This is based on the "Size of Region" field you have defined for each codecave. If you didn't put a size, you wont see it in the size analysis.  
 
 [Screenshot: Code size progress bars]
 
