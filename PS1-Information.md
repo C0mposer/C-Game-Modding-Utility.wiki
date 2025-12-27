@@ -6,9 +6,7 @@ Platform-specific tips and knowledge for modding PlayStation 1 games.
 
 ## PS1 Template
 
-When creating a new PS1 project, the utility prompts you to apply the **PS1 Template**. This template automatically sets up:
-
-**What it creates:**
+When creating a new PS1 project, the utility prompts you to apply the **PS1 Template**. This template automatically sets up:  
 - **PS1 Header codecave** (~0x750 bytes at `0x8000B0B8`)
 - **Auto-detected hook**
 - **syscalls.s** - Assembly file with BIOS syscall for printf
