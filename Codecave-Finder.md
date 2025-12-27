@@ -5,7 +5,7 @@ To open the Codecave Finder, click **Tools->Codecave Finder**
 There are 2 tabs you'll see, which are different strategies for finding codecaves.
 
 ## Padding finder
-The padding finder scans a chosen file, for a continuous group of padding bytes (0x00).  
+The padding finder scans a chosen file for a continuous group of padding bytes (0x00).  
   
 ### How to use Padding Finder
 - 1. Select which file you'd like to scan for a codecave in (main executable by default)  
@@ -16,5 +16,5 @@ The padding finder scans a chosen file, for a continuous group of padding bytes 
 
 #### Warning about Padding Finder
 The padding finder is not a perfect solution. A sequence of 0x00 bytes in a game file isn't always the best way to find a codecave:
-- 1. It could be written to/read from in memory, even if in the file it is all 0's. Ensure that the memory region isn't being used at runtime, with the built-in [Verfication Tools](Verification-Tools), or manually check it in a memory viewer
+- 1. It could be written to/read from in memory, even if in the file it is all 0's. Ensure that the memory region isn't being used at runtime with the built-in [Verfication Tools](Verification-Tools), or manually check it in a memory viewer
 - 2. The section of 0x00 bytes in the file may not be loaded into memory at all.
