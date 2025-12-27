@@ -1,9 +1,8 @@
 # Binary Patches
 
-Binary patches allow you to inject **any file** directly into a game file at any location.  
-This is useful for replacing raw data like textures, strings, models, or making small hex edits.
+Binary patches allow you to inject any file you choose (textures, data, hex edits) and write them directly into game files at specified locations.  
   
-Unlike C/C++ injection which compiles code, binary patches take any file you choose (textures, data, hex edits) and write them directly into game files at specified locations.
+This is useful for replacing raw data like textures, strings, models, or making small hex edits.
 
 ---
 
