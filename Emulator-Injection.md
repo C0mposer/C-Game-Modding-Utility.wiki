@@ -18,7 +18,8 @@ This tool allows you to inject your mod directly into a supported emulator's RAM
 Before injecting, there are some settings you must turn on in each emulator.
 
 ### Dolphin
-**Each time** you inject your code, you must refresh the JIT Cache by clicking JIT->Refresh Cache. (You must do this every time!)  
+**Each time** you inject your code, you must refresh the JIT Cache by clicking JIT->Refresh Cache.   
+(You must do this every time!)   
 
 ### PCSX2
 **Modern PCSX2:**  
