@@ -57,9 +57,9 @@ Generated automatically when selected.
 
 ## Shared Files & Symbols
 If the new build version is the same game version on the same platform, you can make it share game files, and symbols files.  
-You can either: 
+You can either:  
 A. Duplicate your original build version  
-B. When adding a new build version, you can choose a build version to "Share Game Files" with
+B. When adding a new build version, you can choose a build version to "Share Game Files" with  
 
 ## Switching Active Build
 In the Basic Settings tab, your Build Versions will be listed at the top to select from.  
