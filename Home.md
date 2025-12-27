@@ -34,7 +34,7 @@
 [Memory Address VS File Address/Offset](Memory-Address-VS-File-Address)  
 [Injection Types](Injection-Types)  
 [Disk File VS External File](Disk-File-VS-External-File)  
-[Creating Cheat Codes](Cheat-Code-Export) *(Gecko, Action Replay, GameShark)*     
+[Export Mod as Cheat Codes](Cheat-Code-Export) *(Gecko, Action Replay, GameShark)*     
 
 ### Platform-Specific Topics
 [PlayStation 1](PS1-Information)  
