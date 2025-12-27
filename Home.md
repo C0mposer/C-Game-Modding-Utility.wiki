@@ -40,7 +40,7 @@
 [Working with Structs & Types](Structs-And-Types)  
 
 ### ASM Topics
-[Multi-Patch ASM Files](Multi-Patch ASM)
+[Multi-Patch ASM Files](Multi-Patch-ASM)
 
 ### Advanced Hooking Techniques  
 [Hook Macros](Hook-Macros) *(C macros that generate hooks)*  
