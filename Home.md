@@ -21,21 +21,17 @@
 [Emulator Injection](Emulator-Injection)  
 [Code Size Analysis & Overflow Warnings](Code-Size-Analysis)  
 
-### Platform-Specific Guides  
-[PlayStation 1 Modding](PS1-Modding-Guide)  
-[PlayStation 2 Modding](PS2-Modding-Guide)  
-[GameCube Modding](GameCube-Modding-Guide)  
-[Wii Modding](Wii-Modding-Guide)  
-
 ### Built-in Tools  
 [Codecave Finder](Codecave-Finder)  
 [Memory Watch](Memory-Watch)  
 [Hex Differ](Hex-Differ)  
 [Assembly Viewer](Assembly-Viewer)  
 
-### Reverse Engineering  
-[Finding Game Symbols](Finding-Game-Symbols)  
-[Understanding Game Executables](Understanding-Executables) *(ELF, DOL, PSX-EXE)*  
+### Platform-Specific Guides  
+[PlayStation 1 Modding](PS1-Modding-Guide)  
+[PlayStation 2 Modding](PS2-Modding-Guide)  
+[GameCube Modding](GameCube-Modding-Guide)  
+[Wii Modding](Wii-Modding-Guide)  
 
 ### Programming in C/C++  
 [Using C to Interact With In Game Symbols](Using-C-to-Interact-With-In-Game-Symbols)  
@@ -66,41 +62,15 @@
 ### Advanced Topics  
 [Injection Types](Injection-Types)  
 [Binary Patches](Binary-Patches)  
-**Memory & Injection:**  
 [Memory Address VS File Address/Offset](File-Offset-Calculation)  
-[Section Maps](Section-Maps) *(.text, .data, .bss, .rodata)*  
-[External File Injection](External-File-Injection)  
-
-**Project Management:**  
-[Build Version Management](Build-Version-Management)  
-[Symbol File Organization](Symbol-File-Organization)  
+[External File Injection](External-File-Injection)   
+[Understanding Game Executables](Understanding-Executables) *(ELF, DOL, PSX-EXE)*  
 
 **Performance:**  
 [Reducing Code Size](Code-Size-Optimization)  
 
-### Troubleshooting  
-[Common Issues & Solutions](Common-Issues)  
-[Compilation Errors](Compilation-Errors)  
-[Linking Errors](Linking-Errors)  
-[Emulator Injection Failed](Emulator-Injection-Troubleshooting)  
-[ISO Build Failed](ISO-Build-Troubleshooting)  
-[Code Size Overflow](Code-Size-Overflow)  
-[Symbol Not Found](Symbol-Not-Found)  
-
-
-### Examples & Tutorials  
-[Example: Simple Health Mod](Example-Health-Mod)  
-[Example: Practice ROM Features](Example-Practice-ROM)  
-[Example: Multiplayer Mod](Example-Multiplayer-Mod)  
-
 ### FAQ  
 [Do I Need to Know Assembly?](FAQ-Assembly)  
-[Can I Use External Libraries?](FAQ-Libraries)  
-[How Do I Distribute My Mod?](FAQ-Distribution)  
 
 ### Community  
-[Contributing to This Tool](Contributing)  
-[Reporting Bugs](Reporting-Bugs)  
-[Feature Requests](Feature-Requests)  
-[Community Mods Showcase](Community-Showcase)  
 [Discord / Support](Support)  
