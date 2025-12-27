@@ -34,24 +34,17 @@
 [GameCube Modding](GameCube-Modding-Guide)  
 [Wii Modding](Wii-Modding-Guide)  
 
-### Programming in C/C++  
-[Using C to Interact With In Game Symbols](Using-C-to-Interact-With-In-Game-Symbols)  
+### C/C++ Topics
 [Using C++](Using-C-Plus-Plus)  
 [Header Files & Include Paths](Header-Files)  
 [Working with Structs & Types](Structs-And-Types)  
-[Calling In-Game Functions](Calling-In-Game-Functions)  
-[Using Assembly (.s files)](Using-Assembly)  
-[Inline Assembly](Inline-Assembly)  
-[Compiler Flags & Optimization](Compiler-Flags)  
+
+### ASM Topics
+[Multi-Patch ASM Files](Multi-Patch ASM)
 
 ### Advanced Hooking Techniques  
-[Hook Types Explained](Hook-Types) *(J_HOOK, JAL_HOOK, B_HOOK, BL_HOOK)*  
-[Auto-Hook Macros](Auto-Hook-Macros) *(C macros that generate hooks)*  
-[Temporary vs Permanent Hooks](Temporary-Hooks)  
+[Hook Macros](Hook-Macros) *(C macros that generate hooks)*  
 [Replacing An Entire Function](Replacing-An-Entire-Function)  
-[Replacing Part of a Function](Replacing-Part-of-a-Function)  
-[Multi-File Hooks](Multi-File-Hooks) *(Hooking across overlay files)*  
-[Hook Chaining](Hook-Chaining) *(Multiple mods hooking same function)*  
 
 ### Advanced Topics  
 [Injection Types](Injection-Types)  
