@@ -30,7 +30,7 @@ Let's say, some game has a `PLAYER.DAT` file that is encrypted, that you want to
 **Workflow:**  
 1. **Decrypt:** Use whatever decryption tool is needed
    ```
-   decrypt.exe PLAYER.DAT → PLAYER_decrypted.DAT
+   decrypt.exe PLAYER.DAT PLAYER_decrypted.DAT
    ```
 
 2. **Add decrypted file as game file:** Choose `PLAYER_decrypted.DAT` from outside the extracted game folder
@@ -42,7 +42,7 @@ Let's say, some game has a `PLAYER.DAT` file that is encrypted, that you want to
 
 5. **Re-encrypt:** Use whatever encryption tool is needed
    ```
-   encrypt.exe build/patched_PLAYER_decrypted.DAT → PLAYER.DAT
+   encrypt.exe build/patched_PLAYER_decrypted.DAT PLAYER.DAT
    ```
 
 6. **Replace:** Manually rebuild the game with the re-encrypted, modified `PLAYER.DAT` 
