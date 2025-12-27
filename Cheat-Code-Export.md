@@ -21,7 +21,8 @@ Go to **Build Tab** -> **Compile** your mod -> **Export Cheats** section.
 You'll be presented with the different code formats supported by the current build version's platform
 
 ## Tips
-**Choosing a format:**
+**Choosing a format:**  
+  
 **PS2:** 
 - Use pnach for PCSX2  
 - Use PS2RD for real hardware  
