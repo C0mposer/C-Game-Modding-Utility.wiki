@@ -7,5 +7,5 @@ Once opened, at the top you will have to ability to load any file that has been 
 Then, you can select exactly what modification to view the difference of
   
 On the left you will see the original file, and on the right you will see the modified file.  
-Anything highlighted in red, are bytes that were modified from either code, or a binary patch.
-Anything highlighted in yellow, is the total size of the codecave (if applicable)
+Anything highlighted in red, are bytes that were modified from either code, or a binary patch.  
+Anything highlighted in yellow, is the total size of the codecave (if applicable)  
