@@ -1,4 +1,4 @@
-The Codecave Finder, makes finding areas in game files to repurpose for mod code, much easier.
+The Codecave Finder makes finding areas in game files to repurpose for mod code, much easier.
   
 To open the Codecave Finder, click **Tools->Codecave Finder**  
   
