@@ -6,7 +6,7 @@
 This is usually automatically calculated through the game's Section Map.  
 
 ## Section Maps
-The utility tries to **automatically builds a section map** when you load a game file:
+The utility tries to **automatically build a section map** when you load a game file:
 
 1. Parses the game file if it's an executable file (DOL, ELF, etc)
 2. Identifies all sections (.text, .data, etc.)
