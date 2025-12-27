@@ -16,7 +16,7 @@ Creates a new file that contains the code for that codecave. Gets added to the d
 You still choose a memory address, because it assumes you will load this file from the disk into memory eventually.
 
 **Use when:**
-- You want to load code from the disk into one of the many [free kernal spaces](), depending on the platform.
+- You want to load code from the disk into a free memory location, or one of the many [free kernal spaces](), depending on the platform.
 - You want to load different code into the same codecave dynamically depending on different situations. (Overlay code)
 
 ## Memory Only
