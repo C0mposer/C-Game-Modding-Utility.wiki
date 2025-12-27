@@ -28,8 +28,6 @@ Add memory addresses manually to watch in real-time.
 3. Enter **name** (optional)
 4. Click **Add Watch**
 
-The value will appear in the table and update continuously.
-
 ### Editing Values
 
 **Quick edit:**
