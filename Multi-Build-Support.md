@@ -68,6 +68,7 @@ If compiling/building with the CLI, you can specify a build version with --build
 
 ## Conditional Compilation
 When compiling, the current build version & the current platform gets passed as a preprocessor #define in a few different ways.  
+  
 These are the different ways you can check the current build version or platform in your code:
 A. Check the build name:
 ```c
