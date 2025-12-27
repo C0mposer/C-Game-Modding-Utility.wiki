@@ -19,6 +19,7 @@
 [Compilation](Compiling-Your-Code)  
 [Building ISOs](Building-ISOs)  
 [Emulator Injection](Emulator-Injection)  
+[Generating an Xdelta Patch](xdelta)
 [Code Size Analysis & Overflow Warnings](Code-Size-Analysis)  
 
 ### Built-in Tools  
@@ -52,16 +53,10 @@
 [Multi-File Hooks](Multi-File-Hooks) *(Hooking across overlay files)*  
 [Hook Chaining](Hook-Chaining) *(Multiple mods hooking same function)*  
 
-### Distribution & Sharing  
-[Building Final ISOs](Building-Final-ISOs)  
-[Generating xdelta Patches](Xdelta-Patches)  
-[Best Practices for Sharing Mods](Sharing-Best-Practices)  
-[Creating Cheat Codes](Cheat-Code-Export) *(Gecko, Action Replay)*  
-[Version Management](Version-Management)  
-
 ### Advanced Topics  
 [Injection Types](Injection-Types)  
 [Binary Patches](Binary-Patches)  
+[Creating Cheat Codes](Cheat-Code-Export) *(Gecko, Action Replay, GameShark)*  
 [Memory Address VS File Address/Offset](File-Offset-Calculation)  
 [External File Injection](External-File-Injection)   
 [Understanding Game Executables](Understanding-Executables) *(ELF, DOL, PSX-EXE)*  
