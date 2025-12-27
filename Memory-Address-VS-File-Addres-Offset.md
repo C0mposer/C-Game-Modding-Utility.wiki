@@ -17,9 +17,9 @@ The utility tries to **automatically builds a section map** when you load a game
 Simply check the **Auto-Calculate from Offset** checkbox in any of the Modification tabs, and it will fill in the file address.
 
 ## Sections Explained
-| **.text** | - This is where the game's code/functions lives. You're not silly for thinking .text is a strange name for this, I agree :)
-| **.data** | - Initialized global variables
-| **.rodata** | - Read-only data. String constants, lookup tables, const variables, etc.
-| **.bss** | - Uninitialized global variables
-
+**.text** - This is where the game's code/functions lives. You're not silly for thinking .text is a strange name for this, I agree :)  
+**.data** - Initialized global variables  
+**.rodata** - Read-only data. String constants, lookup tables, const variables, etc.  
+**.bss** - Uninitialized global variables  
+  
 Each section can have it's own file address -> memory address mapping.
