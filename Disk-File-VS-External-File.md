@@ -1,4 +1,4 @@
-In the "Game Files to Inject Into" Tab, you might notice that there are two types of files you can select.
+In the "Game Files to Inject Into" Tab, you might notice that there are two types of files allowed:
 
 **Disk Files (DF):** Files from inside the game folder
 - When you choose a file from **inside** of the game folder, it will automatically mark it as a disk file (DF)
