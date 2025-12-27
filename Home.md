@@ -37,10 +37,10 @@
 [Creating Cheat Codes](Cheat-Code-Export) *(Gecko, Action Replay, GameShark)*     
 
 ### Platform-Specific Topics
-[PlayStation 1](PS1 Information)  
-[PlayStation 2](PS2 Information)  
-[GameCube](GameCube Information)  
-[Wii](Wii Information)  
+[PlayStation 1](PS1-Information)  
+[PlayStation 2](PS2-Information)  
+[GameCube](GameCube-Information)  
+[Wii](Wii-Information)  
 
 ### C/C++ Topics
 [Using C++](Using-C-Plus-Plus)  
