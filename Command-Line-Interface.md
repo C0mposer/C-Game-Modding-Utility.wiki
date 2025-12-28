@@ -23,9 +23,6 @@ Select Command:
 Enter number (1-10), 'exit', or press Enter to compile: 
 ```
 
-```bash
-mod_utility.exe [COMMAND] [OPTIONS]
-```
 ## Explicit Commands
 You can also run a single command, like so:  
 ```bash
