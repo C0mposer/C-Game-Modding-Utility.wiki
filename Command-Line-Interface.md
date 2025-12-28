@@ -28,7 +28,9 @@ You can also run a single command, like so:
 ```bash
 mod_utility.exe [COMMAND] [PROJECT] <optional_args>
 ```
-
+  
+### Commands
+---
 ### --help
 Show command help.
 
