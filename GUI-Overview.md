@@ -37,7 +37,7 @@ When you first launch the utility, you'll see the startup window:
 ### 1. Basic Settings
 Interface for managing Build Versions, and their symbols files.
 
-### 2. Game Files to Inject Into
+### 2. Target Game Files
 Interface for managing which files from the game you'd like to inject code into. (See: [Disk files VS External Files](https://github.com/C0mposer/C-Game-Modding-Utility/wiki/Disk-File-VS-External-File))
 
 ### 3. Modifications
