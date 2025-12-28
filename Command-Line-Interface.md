@@ -88,3 +88,26 @@ Display project information.
 ```bash
 mod_utility.exe info [PROJECT]
 ```
+
+## Interactive Mode
+If you put the project name as the only argument with no other commands, it will open the GUI in **Interactive Mode*
+```bash
+mod_utility.exe [PROJECT]
+```
+  
+This will allow you to choose which actions to preform, until you close out of the CLI.
+```bash
+Select Command:
+  [1] compile         - Compile project sources (default)
+  [2] build           - Full build (compile + ISO)
+  [3] inject          - Inject into running emulator
+  [4] xdelta          - Generate xdelta patch
+  [5] clean           - Clean build artifacts
+  [6] validate        - Validate project setup
+  [7] list-builds     - List build versions
+  [8] set-build       - Switch build version
+  [9] info            - Show project information
+  [10] exit            - Exit modtool
+
+Enter number (1-10), 'exit', or press Enter for compile: 
+```
