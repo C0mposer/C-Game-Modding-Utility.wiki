@@ -38,7 +38,7 @@ When you first launch the utility, you'll see the startup window:
 Interface for managing Build Versions, and their symbols files.
 
 ### 2. Game Files to Inject Into
-Interface for managing which files from the game you'd like to inject code into. (The [main executable](google.com) will be here by default)
+Interface for managing which files from the game you'd like to inject code into. (See: [Disk files VS External Files](https://github.com/C0mposer/C-Game-Modding-Utility/wiki/Disk-File-VS-External-File)
 
 ### 3. Modifications
 Interface for managing your codecaves, hooks, and binary patches.
