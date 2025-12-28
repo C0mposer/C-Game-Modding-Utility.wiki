@@ -18,7 +18,7 @@ Select Command:
   [7] list-builds     - List build versions
   [8] set-build       - Switch build version
   [9] info            - Show project information
-  [10] exit            - Exit modtool
+  [10] exit           - Exit modtool
 
 Enter number (1-10), 'exit', or press Enter for compile: 
 ```
