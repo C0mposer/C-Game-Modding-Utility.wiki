@@ -22,7 +22,7 @@ Select Command:
 
 Enter number (1-10), 'exit', or press Enter to compile: 
 ```
-
+---
 ## Explicit Commands
 You can also run a single command, like so:  
 ```bash
@@ -30,7 +30,6 @@ mod_utility.exe [COMMAND] [PROJECT] <optional_args>
 ```
   
 ### Commands
----
 ### --help
 Show command help.
 
