@@ -20,7 +20,7 @@ Select Command:
   [9] info            - Show project information
   [10] exit           - Exit modtool
 
-Enter number (1-10), 'exit', or press Enter for compile: 
+Enter number (1-10), 'exit', or press Enter to compile: 
 ```
 
 ```bash
