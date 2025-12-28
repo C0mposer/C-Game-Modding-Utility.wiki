@@ -1,5 +1,5 @@
 ## Interactive Mode
-If you put the project name as the only argument with no other commands, it will open the GUI in **Interactive Mode*.  
+If you put the project name as the only argument with no other commands, it will open the CLI in **Interactive Mode**.  
   
 This is the simplest way to use the CLI
 ```bash
