@@ -29,7 +29,7 @@ void SomeFunction(void) {
 ```
 
 **What happens:**
-1. Preprocessor finds `JAL_HOOK` macro
+1. The utility finds the `J_HOOK` macro
 2. Generates `asm/AutoHook_DEFAULT.s` with:
 ```asm
 .set noreorder
