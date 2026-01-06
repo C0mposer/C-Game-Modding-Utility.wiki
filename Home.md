@@ -54,11 +54,5 @@
 [Hook Macros](Hook-Macros) *(C macros that generate hooks)*  
 [Replacing An Entire Function](Replacing-An-Entire-Function)  
 
-### Performance
-[Reducing Code Size](Code-Size-Optimization)  
-
-### FAQ  
-[Do I Need to Know Assembly?](FAQ-Assembly)  
-
 ### Community  
-[Discord / Support](Support)  
+[Discord](Discord)  
