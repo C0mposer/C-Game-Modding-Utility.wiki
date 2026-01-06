@@ -51,7 +51,7 @@
 [Multi-Patch ASM Files](Multi-Patch-ASM)
 
 ### Advanced Hooking Techniques  
-[Hook Macros](Hook-Macros) *(C macros that generate hooks)*  
+[Hook Macros](Hook-Macros)  
 [Replacing An Entire Function](Replacing-An-Entire-Function)  
 
 ### Community  
