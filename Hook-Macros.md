@@ -68,5 +68,4 @@ It's important to know that when you replace a JAL/BL, if you want the functiona
 - Replacing entire functions
 
 ## How it compiles
-- Recreated each build to detect  changes
-- Cleaned up automatically
+- Recreated on each compilation to detect  changes
