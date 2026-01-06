@@ -1,3 +1,5 @@
+## TODO: THIS SHOULD BE UPDATED TO REFLECT THE REWRITE
+
 So we know how to hook into a function to call our own custom code, but how do we replace an entire function so that any time the game calls it, it calls our code instead and ***not*** the games code?
 
 1. Find the address of any function you want to replace  
