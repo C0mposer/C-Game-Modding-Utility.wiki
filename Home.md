@@ -47,7 +47,7 @@
 [Header Files & Include Paths](Header-Files)  
 [Working with Structs & Types](Structs-And-Types)  
 
-### ASM Topics
+### Multi Patch ASM  
 [Multi-Patch ASM Files](Multi-Patch-ASM)
 
 ### Advanced Hooking Techniques  
