@@ -10,6 +10,7 @@
 
 ### Overview
 [GUI Overview](GUI-Overview)  
+[Hotkeys](Hotkeys)  
 [Command Line Interface (CLI)](Command-Line-Interface)  
 [Text Editor Integration](Text-Editor-Integration)  
 [Project Structure Explained](Project-Structure)  
