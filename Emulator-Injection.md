@@ -50,6 +50,7 @@ You must be on **Interpreter** to inject code into Duckstation
 
 ### BizHawk
 Currently, you can only inject into BizHawk when using the Octoshock core. Nymashock is currently not supported.  
+  
 Make sure you have it selected here: Config->Preferred Cores->PSX->Octoshock
 
 ### Mednafen
