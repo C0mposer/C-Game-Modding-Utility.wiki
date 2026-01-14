@@ -49,7 +49,8 @@ You must be on **Interpreter** to inject code into Duckstation
 - B. Under **CPU Emulation** change **Execution Mode** to **Interpreter (Slowest)**  
 
 ### BizHawk
-Currently, you can only inject into BizHawk version 2.6.1. It should work out of the box.
+Currently, you can only inject into BizHawk when using the Octoshock core. Nymashock is currently not supported.  
+Make sure you have it selected here: Config->Preferred Cores->PSX->Octoshock
 
 ### Mednafen
 Currently, you can only inject into Mednafen versions 1.29 & 1.31. It should work out of the box.
