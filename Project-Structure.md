@@ -113,35 +113,15 @@ When you have multiple build versions (NTSC, PAL, etc.), your project structure 
 MyProject/
 ├── symbols/
 │   ├── NTSC.txt             # NTSC version symbols
-│   ├── PAL.txt              # European symbols
-│   └── J.txt                # Japanese symbols
+│   ├── PAL.txt              # PAL symbols
+│   └── J.txt                # JP symbols
 ├── asm/
 │   ├── AutoHook_NTSC.s      # Auto-hooks for NTSC version
 │   ├── AutoHook_PAL.s       # Auto-hooks for PAL version
 │   └── AutoHook_J.s         # Auto-hooks for JP version
 └── .config/
     └── game_files/
-        ├── NTSC-U/          # Extracted US game
+        ├── NTSC-U/          # Extracted NTSC game
         ├── PAL/             # Extracted PAL game
         └── J/               # Extracted JP game
 ```
-
-**See:** [Multi-Build Support](Multi-Build-Support) for details
-
-### Version Control
-If using Git:
-```gitignore
-# .gitignore
-build/
-.config/
-```
-
-**Do commit:**
-- Source code (`src/`, `include/`, `asm/`)
-- Symbols (`symbols/`)
-- Project config (`.modproj`)
-
-**Don't commit:**
-- Build artifacts (.config/)
-- Extracted game files (.config/game_files)
-- Modded Game ISOs (build/)
