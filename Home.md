@@ -33,7 +33,7 @@
 
 ### Advanced Topics  
 [Binary Patches](Binary-Patches)  
-[Memory Address VS File Address/Offset](Memory-Address-VS-File-Address)  
+[Memory Address VS File Address](Memory-Address-VS-File-Address)  
 [Injection Types](Injection-Types)  
 [Disk File VS External File](Disk-File-VS-External-File)     
 
