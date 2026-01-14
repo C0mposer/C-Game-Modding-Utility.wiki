@@ -45,7 +45,6 @@
 
 ### C/C++ Topics
 [Using C++](Using-C-Plus-Plus)  
-[Header Files & Include Paths](Header-Files)  
 [Working with Structs & Types](Structs-And-Types)  
 
 ### ASM Macros  
