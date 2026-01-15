@@ -11,5 +11,8 @@
 4. Open a terminal in the extracted folders directory
 5. Run ***```wine mod_utility.exe```***
 
+### Emulators on Liunx
+If you want to use the emulator injection feature, you must also run the windows exe version of the emulator through wine.
+
 #### Native
 - I am working on a native linux port but it is currently not ready.     You can use wine to run this utility on linux for now, however.
