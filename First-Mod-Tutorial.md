@@ -186,8 +186,7 @@ mod_utility.exe build MyFirstMod
 mod_utility.exe xdelta MyFirstMod
 ```
 ### Learn More:
-- **[Finding Game Symbols](Finding-Game-Symbols)**
-- **[Calling In-Game Functions](Calling-In-Game-Functions)**
+- **[Interacting with in-game variables & functions](Using-C-to-Interact-With-In-Game-Symbols)**
 - **[Example Mods](Example-Health-Mod)** - See more examples
 
 ## Troubleshooting
