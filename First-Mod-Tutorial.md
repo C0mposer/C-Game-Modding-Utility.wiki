@@ -187,13 +187,8 @@ mod_utility.exe xdelta MyFirstMod
 ```
 ### Learn More:
 - **[Finding Game Symbols](Finding-Game-Symbols)**
-- **[Hook Types Explained](Hook-Types)**
 - **[Calling In-Game Functions](Calling-In-Game-Functions)**
 - **[Example Mods](Example-Health-Mod)** - See more examples
-
-### Advanced Features:
-- **[Multi-Build Support](Multi-Build-Support)** - Support multiple game versions
-- **[Memory Watch](Memory-Watch)** - Debug in real-time
 
 ## Troubleshooting
 
